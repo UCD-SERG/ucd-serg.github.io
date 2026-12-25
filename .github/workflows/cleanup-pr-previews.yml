@@ -1,0 +1,19 @@
+# Weekly sweep that deletes gh-pages preview directories (pr-preview/) for PRs
+# that are no longer open, via Morrison-Lab/gha's reusable workflow.
+#
+# Do not add a `concurrency:` group named `gh-pages` here: the reusable
+# workflow already uses that name on its job, and a caller-level group with the
+# same name deadlocks.
+name: Clean up PR Previews
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 0 * * 0' # Sundays at midnight UTC
+
+jobs:
+  cleanup:
+    permissions:
+      contents: write
+      pull-requests: read
+    uses: Morrison-Lab/gha/.github/workflows/cleanup-pr-previews.yml@v2
