@@ -3,6 +3,7 @@
 .RData
 .Ruserdata
 docs/
+_site/
 /.quarto/
 ucd.serg.github.io.Rcheck/
 ucd.serg.github.io*.tar.gz
@@ -14,4 +15,3 @@ ucd.serg.github.io*.tgz
 
 # Quarto installer
 *.deb
-_site/
