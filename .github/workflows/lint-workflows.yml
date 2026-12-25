@@ -1,0 +1,22 @@
+# Audits these workflows with actionlint (syntax/semantics) and zizmor
+# (security), via Morrison-Lab/gha's reusable workflow.
+#
+# Warn-only for now: the existing workflows carry findings (mostly actions
+# referenced by tag instead of commit SHA), and a blocking check would turn
+# unrelated PRs red. Set `fail: true` once those are cleared.
+name: Lint Workflows
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    uses: Morrison-Lab/gha/.github/workflows/lint-workflows.yml@v2
+    with:
+      fail: false
