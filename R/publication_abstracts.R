@@ -84,7 +84,7 @@ fetch_publication_abstract <- function(doi, request = publication_json) {
   records <- europe_pmc$resultList$result
   for (record in records) {
     if (!is.null(record$doi) &&
-        identical(normalize_publication_doi(record$doi), doi)) {
+          identical(normalize_publication_doi(record$doi), doi)) {
       abstract <- publication_abstract_record(
         record$abstractText, source, record$license, record$pmid
       )
@@ -103,7 +103,7 @@ fetch_publication_abstract <- function(doi, request = publication_json) {
   )
   record <- crossref$message
   if (!is.null(record$DOI) &&
-      identical(normalize_publication_doi(record$DOI), doi)) {
+        identical(normalize_publication_doi(record$DOI), doi)) {
     license <- vapply(record$license, function(x) x$URL, character(1))
     abstract <- publication_abstract_record(record$abstract, source, license)
     if (!is.null(abstract)) {

@@ -46,15 +46,19 @@ stopifnot(
 # Cached abstracts must survive outages and must not be fetched again.
 cache_file <- tempfile(fileext = ".yml")
 yaml::write_yaml(list("10.1234/example" = record), cache_file)
-calls <- 0L
+fetch_state <- new.env(parent = emptyenv())
+fetch_state$calls <- 0L
 failed_fetch <- function(doi) {
-  calls <<- calls + 1L
+  fetch_state$calls <- fetch_state$calls + 1L
   stop("Service unavailable")
 }
 cached <- update_publication_abstracts(
   c("10.1234/example", "10.1234/missing"), cache_file, failed_fetch
 )
-stopifnot(calls == 1L, identical(cached[["10.1234/example"]], record))
+stopifnot(
+  fetch_state$calls == 1L,
+  identical(cached[["10.1234/example"]], record)
+)
 unlink(cache_file)
 
 # The existing BibTeX-to-listing step must retain abstracts, author initials,
