@@ -1,0 +1,28 @@
+[
+  {
+    "listing": "/team.html",
+    "items": [
+      "/people/skang/bio-skang.html",
+      "/people/kwlai/bio-kwlai.html",
+      "/people/sschild/bio-sschild.html",
+      "/people/kvaidya/kvaidya.html",
+      "/people/yxewang/bio-yxewang.html",
+      "/people/kaiemjoy/bio-kaiemjoy.html",
+      "/people/demorrison/bio-demorrison.html",
+      "/people/ekamau/bio-ekamau.html",
+      "/people/ksjlee/bio-ksjlee.html"
+    ]
+  },
+  {
+    "listing": "/software.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": []
+  },
+  {
+    "listing": "/publications.html",
+    "items": []
+  }
+]

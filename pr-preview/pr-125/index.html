@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.10">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>UC Davis Seroepidemiology Research Group – UCD-SeRG</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-4a08cf0ffd718028001d60399b47bcbf.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-fdb9f168ff8370c604b7e0489986b63d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-4a08cf0ffd718028001d60399b47bcbf.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-latest-publications .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-author','listing-container-title','listing-doi','listing-id','listing-issue','listing-issued','listing-page','listing-title','listing-type','listing-url','listing-volume','listing-journal-title','listing-date','listing-highlight','listing-abstract','listing-abstract-kind','listing-abstract-source','listing-pmid','listing-citation-authors','listing-citation-title','listing-citation-title-parts','listing-issn','listing-publisher','listing-title-short','listing-editor',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      
+      searchColumns: ["listing-author","listing-container-title","listing-doi","listing-id","listing-issue","listing-issued","listing-page","listing-title","listing-type","listing-url","listing-volume","listing-journal-title","listing-date","listing-highlight","listing-abstract","listing-abstract-kind","listing-abstract-source","listing-pmid","listing-citation-authors","listing-citation-title","listing-citation-title-parts","listing-issn","listing-publisher","listing-title-short","listing-editor"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-latest-publications'] = new List('listing-latest-publications', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-group-photos .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-order','listing-title','listing-image','listing-full-image','listing-alt','listing-fit',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-order","listing-title","listing-image","listing-full-image","listing-alt","listing-fit"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-group-photos'] = new List('listing-group-photos', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed home-page quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        setTimeout(() => {
+          window.scrollTo(0, scrollY);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">UCD-SeRG</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="./index.html" aria-current="page"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./team.html"> 
+<span class="menu-text">Team</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./software.html"> 
+<span class="menu-text">Software</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./opportunities.html"> 
+<span class="menu-text">Opportunities</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./lab-manual.html"> 
+<span class="menu-text">Lab Manual</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content" tabindex="-1"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">UC Davis Seroepidemiology Research Group</h1></header>
+
+
+<header id="title-block-header">
+
+
+</header>
+
+
+<section class="home-hero" aria-labelledby="home-heading">
+  <div class="home-hero-copy">
+    <p class="home-eyebrow">UC Davis Seroepidemiology Research Group</p>
+    <h1 id="home-heading">Measuring infection.<br>Informing public health.</h1>
+    <p class="home-intro">We develop methods to measure infectious disease burden, including infections missed by routine surveillance. We combine antibody data, field studies, and open-source tools to help guide public health decisions.</p>
+    <p class="home-leadership">Led by Dr. Kristen Aiemjoy at the University of California, Davis School of Medicine, and Dr. Ezra Morrison at Western Washington University.</p>
+    <div class="home-actions">
+      <a class="home-button" href="team.html">Meet our team <span aria-hidden="true">→</span></a>
+      <a class="home-text-link" href="software.html">Explore our tools <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <figure class="home-hero-photo figure">
+    <a class="home-photo-link" href="figures/CaT-serocalculator workshop 2026.jpg" data-photo="" data-caption="Our recent serocalculator workshop, held alongside the Coalition Against Typhoid meeting in Phnom Penh, Cambodia, in 2026, welcomed participants from 17 countries." aria-label="Enlarge the Phnom Penh workshop photo">
+      <img src="figures/serocalculator-phnom-penh-2026.jpg" alt="Participants from 17 countries at the serocalculator workshop in Phnom Penh, Cambodia" width="1800" height="1114" fetchpriority="high" decoding="async" class="figure-img">
+    </a>
+    <figcaption>Our recent serocalculator workshop, held alongside the Coalition Against Typhoid meeting in Phnom Penh, Cambodia, in 2026, welcomed participants from 17 countries.</figcaption>
+  </figure>
+</section>
+
+<section class="home-section" aria-labelledby="research-heading">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">Our research</p>
+      <h2 id="research-heading" class="anchored">From antibody measurements to better surveillance</h2>
+    </div>
+  </div>
+  <div class="home-research-grid">
+    <article class="home-research-card">
+      <h3 class="anchored">Antibodies as evidence</h3>
+      <p>Use antibody responses to understand the burden of enteric fever, scrub typhus, melioidosis, shigella and cholera infections.</p>
+    </article>
+    <article class="home-research-card">
+      <h3 class="anchored">Surveillance in the field</h3>
+      <p>Work with partners in South Asia, Southeast Asia, sub-Saharan Africa, and Latin America to study infection in communities.</p>
+    </article>
+    <article class="home-research-card">
+      <h3 class="anchored">Methods anyone can use</h3>
+      <p>Develop open-source statistical methods and software to translate antibody data into estimates of infection.</p>
+    </article>
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="publications-heading">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">Recent work</p>
+      <h2 id="publications-heading" class="anchored">Latest publications</h2>
+      <p>Recent published papers from the group.</p>
+    </div>
+    <a class="home-text-link" href="publications.html">View all publications <span aria-hidden="true">→</span></a>
+  </div>
+<div id="listing-latest-publications" class="quarto-listing quarto-listing-container-custom">
+<div class="home-publications-grid">
+  
+  <article class="home-publication">
+    <div class="home-publication-meta">
+      <span class="home-status home-status-published">Published</span>
+      <span>Sep 2026</span>
+    </div>
+    <h3 class="anchored"><a href="https://doi.org/10.1371/journal.pntd.0014691">Estimating Enteric Fever Seroincidence in Rural Western Cambodia: Findings from a Population-Based Cross-Sectional Serosurvey</a></h3>
+    <p class="home-publication-journal">PLOS Neglected Tropical Diseases</p>
+  </article>
+  
+  <article class="home-publication">
+    <div class="home-publication-meta">
+      <span class="home-status home-status-published">Published</span>
+      <span>Aug 2026</span>
+    </div>
+    <h3 class="anchored"><a href="https://doi.org/10.1016/j.lanmic.2026.101450">Antibody Dynamics after Melioidosis Infection in Thailand: A Retrospective Cohort Study</a></h3>
+    <p class="home-publication-journal">The Lancet Microbe</p>
+  </article>
+  
+  <article class="home-publication">
+    <div class="home-publication-meta">
+      <span class="home-status home-status-published">Published</span>
+      <span>Aug 2026</span>
+    </div>
+    <h3 class="anchored"><a href="https://doi.org/10.3201/eid3208.250753">Use of <i>Salmonella enterica</i> Serovar Typhi Hemolysin E and Lipopolysaccharide IgA to Identify Enteric Fever Cases, South Asia</a></h3>
+    <p class="home-publication-journal">Emerging Infectious Diseases</p>
+  </article>
+  
+  <article class="home-publication">
+    <div class="home-publication-meta">
+      <span class="home-status home-status-published">Published</span>
+      <span>Apr 2026</span>
+    </div>
+    <h3 class="anchored"><a href="https://doi.org/10.1093/ofid/ofag197">Estimating Enteric Fever Seroincidence in Bangladesh using Rapid Serosurveys</a></h3>
+    <p class="home-publication-journal">Open Forum Infectious Diseases</p>
+  </article>
+  
+</div>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+
+<section class="home-section" aria-labelledby="photos-heading">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">Our community</p>
+      <h2 id="photos-heading" class="anchored">Research in action</h2>
+      <p>Field studies, workshops, and collaborations around the world. Select a photo to enlarge it.</p>
+    </div>
+  </div>
+<div id="listing-group-photos" class="quarto-listing quarto-listing-container-custom">
+
+<div class="home-photo-grid">
+  
+  <figure class="home-photo-card figure">
+    <a class="home-photo-link" href="figures/TRN-Ayuthuya.jpg" data-photo="" data-caption="Krista, Kristina, and Kristen attend the Tropical Medicine Microbiology and Immunology Research Network Meeting (TRN) in Phra Nakhon Si Ayutthaya, Thailand, December 2026." aria-label="Enlarge photo: TRN meeting participants in Phra Nakhon Si Ayutthaya, Thailand, December 2026">
+      <img src="figures/home/trn-ayutthaya-2026.jpg" alt="TRN meeting participants in Phra Nakhon Si Ayutthaya, Thailand, December 2026" class="home-photo-contain figure-img" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Krista, Kristina, and Kristen attend the Tropical Medicine Microbiology and Immunology Research Network Meeting (TRN) in Phra Nakhon Si Ayutthaya, Thailand, December 2026.</figcaption>
+  </figure>
+  
+  <figure class="home-photo-card figure">
+    <a class="home-photo-link" href="figures/Kristen-chigger black plating.jpg" data-photo="" data-caption="Kristen trying to use black plates to look for chiggers in Chiang Rai. It takes a lot of patience!" aria-label="Enlarge photo: Kristen using a black plate to look for chiggers during fieldwork in Chiang Rai">
+      <img src="figures/home/chigger-black-plates-chiang-rai.jpg" alt="Kristen using a black plate to look for chiggers during fieldwork in Chiang Rai" class="figure-img" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Kristen trying to use black plates to look for chiggers in Chiang Rai. It takes a lot of patience!</figcaption>
+  </figure>
+  
+  <figure class="home-photo-card figure">
+    <a class="home-photo-link" href="figures/ChiangRaiEthicsBoard.JPG" data-photo="" data-caption="Kristen and colleagues at AFRIMS presenting to the Chiang Rai Province Community Ethics Advisory Board about an upcoming chigger and serosurveillance project." aria-label="Enlarge photo: Kristen and AFRIMS colleagues with the Chiang Rai Province Community Ethics Advisory Board">
+      <img src="figures/home/chiang-rai-ethics-board.jpg" alt="Kristen and AFRIMS colleagues with the Chiang Rai Province Community Ethics Advisory Board" class="home-photo-contain figure-img" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Kristen and colleagues at AFRIMS presenting to the Chiang Rai Province Community Ethics Advisory Board about an upcoming chigger and serosurveillance project.</figcaption>
+  </figure>
+  
+  <figure class="home-photo-card figure">
+    <a class="home-photo-link" href="figures/JITMM-KKK.jpg" data-photo="" data-caption="Kristen, Krista, and Kristina presenting at the Joint International Tropical Medicine Meeting in Bangkok, Thailand, 2026." aria-label="Enlarge photo: Kristen, Krista, and Kristina at JITMM 2026 in Bangkok">
+      <img src="figures/jitmm-2026.jpg" alt="Kristen, Krista, and Kristina at JITMM 2026 in Bangkok" class="figure-img" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Kristen, Krista, and Kristina presenting at the Joint International Tropical Medicine Meeting in Bangkok, Thailand, 2026.</figcaption>
+  </figure>
+  
+  <figure class="home-photo-card figure">
+    <a class="home-photo-link" href="figures/kristen-sam-rodent-fieldwork.jpg" data-photo="" data-caption="Kristen and Sam catching rodents in northern Thailand to optimize scrub typhus surveillance." aria-label="Enlarge photo: Kristen and Sam holding a rodent trap during fieldwork in northern Thailand">
+      <img src="figures/kristen-sam-rodent-fieldwork.jpg" alt="Kristen and Sam holding a rodent trap during fieldwork in northern Thailand" class="figure-img" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Kristen and Sam catching rodents in northern Thailand to optimize scrub typhus surveillance.</figcaption>
+  </figure>
+  
+  <figure class="home-photo-card figure">
+    <a class="home-photo-link" href="figures/sam-krista-csid-thailand.jpg" data-photo="" data-caption="Krista and Sam contributing to the Open Software Tools for Climate-Sensitive Infectious Diseases meeting in Kanchanaburi, Thailand, 2025." aria-label="Enlarge photo: Krista and Sam at the climate-sensitive infectious diseases meeting in Thailand">
+      <img src="figures/home/csid-thailand-2025.jpg" alt="Krista and Sam at the climate-sensitive infectious diseases meeting in Thailand" class="figure-img" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Krista and Sam contributing to the Open Software Tools for Climate-Sensitive Infectious Diseases meeting in Kanchanaburi, Thailand, 2025.</figcaption>
+  </figure>
+  
+  <figure class="home-photo-card figure">
+    <a class="home-photo-link" href="figures/krista-aprc4.jpg" data-photo="" data-caption="Krista presenting at the Asia Pacific Rickettsia Conference in Penang, Malaysia, 2025." aria-label="Enlarge photo: Krista presenting at the Asia Pacific Rickettsia Conference">
+      <img src="figures/home/aprc-2025.jpg" alt="Krista presenting at the Asia Pacific Rickettsia Conference" class="figure-img" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Krista presenting at the Asia Pacific Rickettsia Conference in Penang, Malaysia, 2025.</figcaption>
+  </figure>
+  
+  <figure class="home-photo-card figure">
+    <a class="home-photo-link" href="figures/kristen-donating blood.jpg" data-photo="" data-caption="Kristen donating blood after a collection event for the SURFACE study in Thailand." aria-label="Enlarge photo: Kristen donating blood after a SURFACE study collection event in Thailand">
+      <img src="figures/home/blood-donation-surface.jpg" alt="Kristen donating blood after a SURFACE study collection event in Thailand" class="figure-img" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Kristen donating blood after a collection event for the SURFACE study in Thailand.</figcaption>
+  </figure>
+  
+  <figure class="home-photo-card figure">
+    <a class="home-photo-link" href="figures/kristina-astmh.jpg" data-photo="" data-caption="Kristina presenting at the American Society of Tropical Medicine and Hygiene meeting in Toronto, Canada, 2025." aria-label="Enlarge photo: Kristina presenting her research at the tropical medicine meeting in Toronto">
+      <img src="figures/home/astmh-2025.jpg" alt="Kristina presenting her research at the tropical medicine meeting in Toronto" class="figure-img" loading="lazy" decoding="async">
+    </a>
+    <figcaption>Kristina presenting at the American Society of Tropical Medicine and Hygiene meeting in Toronto, Canada, 2025.</figcaption>
+  </figure>
+  
+</div>
+
+<details class="home-more-photos">
+  <summary>View all 12 photos</summary>
+  <div class="home-photo-grid">
+    
+    <figure class="home-photo-card figure">
+      <a class="home-photo-link" href="figures/sam-surface teting.jpg" data-photo="" data-caption="Sam collecting dried blood spots for the SURFACE study in Thailand." aria-label="Enlarge photo: Sam collecting dried blood spots for the SURFACE study">
+        <img src="figures/home/surface-dbs.jpg" alt="Sam collecting dried blood spots for the SURFACE study" class="figure-img" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Sam collecting dried blood spots for the SURFACE study in Thailand.</figcaption>
+    </figure>
+    
+    <figure class="home-photo-card figure">
+      <a class="home-photo-link" href="figures/krista-kristen-ntds.jpg" data-photo="" data-caption="Krista and Kristen advocating for scrub typhus to join the WHO list of recognized neglected tropical diseases." aria-label="Enlarge photo: Krista and Kristen advocating for recognition of scrub typhus">
+        <img src="figures/home/scrub-typhus-advocacy.jpg" alt="Krista and Kristen advocating for recognition of scrub typhus" class="figure-img" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Krista and Kristen advocating for scrub typhus to join the WHO list of recognized neglected tropical diseases.</figcaption>
+    </figure>
+    
+    <figure class="home-photo-card figure">
+      <a class="home-photo-link" href="figures/serocalculator_kigali.jpg" data-photo="" data-caption="Participants from 19 countries at the serocalculator workshop alongside the Coalition Against Typhoid meeting in Kigali, Rwanda, 2023." aria-label="Enlarge photo: Serocalculator workshop participants from 19 countries in Kigali, 2023">
+        <img src="figures/home/serocalculator-kigali-2023.jpg" alt="Serocalculator workshop participants from 19 countries in Kigali, 2023" class="home-photo-contain figure-img" loading="lazy" decoding="async">
+      </a>
+      <figcaption>Participants from 19 countries at the serocalculator workshop alongside the Coalition Against Typhoid meeting in Kigali, Rwanda, 2023.</figcaption>
+    </figure>
+    
+  </div>
+</details>
+
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+
+<section class="home-join" aria-labelledby="join-heading">
+  <div>
+    <p class="home-eyebrow">Work with us</p>
+    <h2 id="join-heading" class="anchored">Bring your curiosity.</h2>
+    <p>Our research mentorship program welcomes UC Davis undergraduate and master's students from different disciplines. Explore opportunities to learn with us or get in touch about a collaboration.</p>
+  </div>
+  <div class="home-actions">
+    <a class="home-button" href="opportunities.html">Student opportunities <span aria-hidden="true">→</span></a>
+    <a class="home-text-link" href="mailto:ucdserg@ucdavis.edu">Contact the group <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<p class="home-support">Our work is supported by the US National Institutes of Health, the Bill and Melinda Gates Foundation, and the Department of Defense.</p>
+
+<dialog class="home-photo-dialog" aria-labelledby="photo-dialog-caption">
+  <button type="button" class="home-photo-close" aria-label="Close photo">Close <span aria-hidden="true">×</span></button>
+  <img alt="">
+  <p id="photo-dialog-caption"></p>
+</dialog>
+<script src="home-gallery.js" defer=""></script>
+
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions"><ul><li><a href="https://github.com/UCD-SERG/ucd-serg.github.io/edit/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/UCD-SERG/ucd-serg.github.io/blob/main/index.qmd" class="toc-action"><i class="bi empty"></i>View source</a></li><li><a href="https://github.com/UCD-SERG/ucd-serg.github.io/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div></div></footer></body></html>
