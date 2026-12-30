@@ -114,11 +114,96 @@ normalize_bibtex_months <- function(entries) {
   ))
 }
 
+mark_in_press <- function(entry, journal) {
+  # These dates and the publisher describe the preprint, not the accepted paper.
+  entry <- gsub(
+    paste0(
+      ",\\s*(year|month|publisher)\\s*=\\s*",
+      "(\\{[^{}]*\\}|\"[^\"]*\"|[^,}]+)"
+    ),
+    "", entry, ignore.case = TRUE, perl = TRUE
+  )
+  sub(
+    "\\s*}\\s*$",
+    paste0(
+      ", journal={", journal, "}, ",
+      "note={In press; DOI links to preprint}, pubstate={inpress}}"
+    ),
+    entry
+  )
+}
+
+publication_author_names <- function(authors) {
+  vapply(authors, function(author) {
+    if (!is.null(author$literal)) {
+      return(author$literal)
+    }
+    given <- if (is.null(author$given)) "" else author$given
+    parts <- strsplit(given, "[[:space:].-]+")[[1]]
+    initials <- paste0(substr(parts[nzchar(parts)], 1, 1), collapse = "")
+    paste(c(author[["non-dropping-particle"]], author$family, initials),
+          collapse = " ") |>
+      trimws()
+  }, character(1), USE.NAMES = FALSE)
+}
+
+publication_title_markup <- function(title) {
+  title <- gsub("\\\\+(?=[<>])", "", title, perl = TRUE)
+  title <- gsub("\\*([^*]+)\\*", "<i>\\1</i>", title, perl = TRUE)
+  matches <- gregexpr("<i>.*?</i>", title, ignore.case = TRUE, perl = TRUE)
+  italics <- regmatches(title, matches)[[1]]
+  placeholders <- paste0("SERGITALIC", seq_along(italics), "TOKEN")
+  if (length(italics) > 0L) {
+    regmatches(title, matches) <- list(placeholders)
+  }
+  title <- tools::toTitleCase(title)
+  title <- gsub("\\br Package\\b", "R Package", title)
+  title <- gsub("\\b(Hepatitis|Hemolysin) e\\b", "\\1 E", title)
+  title <- gsub("\\bParatyphi a\\b", "Paratyphi A", title)
+  escape_html <- function(text) {
+    text <- gsub("&", "&amp;", text, fixed = TRUE)
+    text <- gsub("<", "&lt;", text, fixed = TRUE)
+    gsub(">", "&gt;", text, fixed = TRUE)
+  }
+  title <- escape_html(title)
+  for (i in seq_along(italics)) {
+    name <- gsub("</?i>", "", italics[[i]], ignore.case = TRUE)
+    substr(name, 1, 1) <- toupper(substr(name, 1, 1))
+    markup <- paste0("<i>", escape_html(name), "</i>")
+    title <- gsub(placeholders[[i]], markup, title, fixed = TRUE)
+  }
+  title
+}
+
+set_publication_journal <- function(entry, journal) {
+  field <- paste0(
+    ",\\s*journal\\s*=\\s*",
+    "(\\{[^{}]*\\}|\"[^\"]*\"|[^,}]+)"
+  )
+  value <- paste0(", journal={", journal, "}")
+  if (grepl(field, entry, ignore.case = TRUE, perl = TRUE)) {
+    return(sub(field, value, entry, ignore.case = TRUE, perl = TRUE))
+  }
+  sub("\\s*}\\s*$", paste0(value, "}"), entry)
+}
+
+publication_title_parts <- function(markup) {
+  document <- xml2::read_html(
+    paste0("<div>", markup, "</div>"), encoding = "UTF-8",
+    options = c("RECOVER", "NOERROR", "NOWARNING", "NONET")
+  )
+  nodes <- xml2::xml_find_all(document, "//body/div/node()")
+  lapply(nodes, function(node) {
+    list(text = xml2::xml_text(node), italic = xml2::xml_name(node) == "i")
+  })
+}
+
 create_pub_listing <- function(bib = bibtex::read.bib(bib_file),
                                bib_file = "publications.bib",
                                author = "Canouil",
                                highlight = seq_along(bibtex_entries) < 3, # nolint: line_length_linter
-                               categories = NULL) { # nolint: line_length_linter
+                               categories = NULL,
+                               abstracts = list()) {
   articles <- lapply(
     X = bib[bib != ""],
     FUN = function(ibib) {
@@ -143,24 +228,54 @@ create_pub_listing <- function(bib = bibtex::read.bib(bib_file),
           "^(\\s*issued:\\s*)(\\d{4}(?:-\\d{2}(?:-\\d{2})?)?)\\s*$",
           '\\1"\\2"'
         )
+      journal_title <- grep("  container-title:", article, value = TRUE) |>
+        stringr::str_replace(
+          "  container-title: (.*)",
+          "  journal-title: '*\\1*'"
+        )
+      if ("  status: in press" %in% article) {
+        journal_title <- sub("'$", " (in press)'", journal_title)
+      }
       article <- c(
         article,
-        grep("  container-title:", article, value = TRUE) |>
-          stringr::str_replace(
-            "  container-title: (.*)",
-            "  journal-title: '*\\1*'"
-          ),
+        journal_title,
         grep("  issued:", article, value = TRUE) |>
           stringr::str_replace("  issued: ", "  date: "),
         grep("doi:", article, value = TRUE) |>
           stringr::str_replace("  doi: ", "  path: https://doi.org/")
       )
+      data <- yaml::yaml.load(paste(article, collapse = "\n"))[[1]]
+      citation <- list()
+      parts <- publication_title_parts(publication_title_markup(data$title))
+      citation[["citation-title"]] <- paste0(
+        vapply(parts, function(x) x$text, character(1)), collapse = ""
+      )
+      citation[["citation-title-parts"]] <- parts
+      if (length(data$author) > 0L) {
+        citation[["citation-authors"]] <- as.list(
+          publication_author_names(data$author)
+        )
+      }
+      fields <- strsplit(yaml::as.yaml(citation), "\n", fixed = TRUE)[[1]]
+      article <- c(article, paste0("  ", fields))
+      metadata <- if (!is.null(data$doi)) {
+        abstracts[[tolower(data$doi)]]
+      } else {
+        NULL
+      }
+      if (length(metadata) > 0L) {
+        metadata <- metadata[!names(metadata) %in% names(data)]
+        if (length(metadata) > 0L) {
+          fields <- strsplit(yaml::as.yaml(metadata), "\n", fixed = TRUE)[[1]]
+          article <- c(article, paste0("  ", fields))
+        }
+      }
       article
     }
   )
   articles <- mapply(
     FUN = function(x, h) c(x, paste("  highlight:", as.integer(h))),
-    articles, highlight
+    articles, highlight, SIMPLIFY = FALSE
   )
   if (!is.null(categories)) {
     articles <- mapply(
@@ -171,7 +286,7 @@ create_pub_listing <- function(bib = bibtex::read.bib(bib_file),
           x
         }
       },
-      articles, categories
+      articles, categories, SIMPLIFY = FALSE
     )
   }
   writeLines(text = unlist(articles),

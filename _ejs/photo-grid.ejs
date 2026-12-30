@@ -1,0 +1,28 @@
+```{=html}
+<% const visibleCount = Number(templateParams['visible-count'] || 9); %>
+<div class="home-photo-grid">
+  <% for (const item of items.slice(0, visibleCount)) { %>
+  <figure class="home-photo-card">
+    <a class="home-photo-link" href="<%= item['full-image'] || item.image %>" data-photo data-caption="<%= item.title %>" aria-label="Enlarge photo: <%= item.alt %>">
+      <img src="<%= item.image %>" alt="<%= item.alt %>" class="<%= item.fit === 'contain' ? 'home-photo-contain' : '' %>" loading="lazy" decoding="async">
+    </a>
+    <figcaption><%= item.title %></figcaption>
+  </figure>
+  <% } %>
+</div>
+<% if (items.length > visibleCount) { %>
+<details class="home-more-photos">
+  <summary>View all <%= items.length %> photos</summary>
+  <div class="home-photo-grid">
+    <% for (const item of items.slice(visibleCount)) { %>
+    <figure class="home-photo-card">
+      <a class="home-photo-link" href="<%= item['full-image'] || item.image %>" data-photo data-caption="<%= item.title %>" aria-label="Enlarge photo: <%= item.alt %>">
+        <img src="<%= item.image %>" alt="<%= item.alt %>" class="<%= item.fit === 'contain' ? 'home-photo-contain' : '' %>" loading="lazy" decoding="async">
+      </a>
+      <figcaption><%= item.title %></figcaption>
+    </figure>
+    <% } %>
+  </div>
+</details>
+<% } %>
+```

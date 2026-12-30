@@ -1,59 +1,119 @@
 ---
 title: "UC Davis Seroepidemiology Research Group"
+page-layout: full
+title-block-style: none
+toc: false
+body-classes: home-page
+listing:
+  - id: latest-publications
+    contents: publications.yml
+    template: _ejs/latest-publications.ejs
+    sort: 'issued desc'
+    max-items: 4
+    exclude:
+      categories: [preprint, in-press]
+  - id: group-photos
+    contents: photos.yml
+    template: _ejs/photo-grid.ejs
+    sort: 'order'
+    template-params:
+      visible-count: 9
 ---
 
-Accurate methods to measure infectious disease burden are essential for guiding public health decisions, 
-yet many infectious diseases remain under-recognized due to limited diagnostics and costly, resource-intensive surveillance systems. 
-Our work addresses this gap by developing seroepidemiologic methods to characterize infection burden in populations. 
-Currently, we focus on enteric fever (*Salmonella Typhi and Paratyphi*), Scrub Typhus (*Orientia tsutsugamushi*), Melioidosis (*Burkholderia pseudomallei*), Shigella (*Shigella spp.*), and Cholera (*Vibrio cholerae*). 
+```{=html}
+<section class="home-hero" aria-labelledby="home-heading">
+  <div class="home-hero-copy">
+    <p class="home-eyebrow">UC Davis Seroepidemiology Research Group</p>
+    <h1 id="home-heading">Measuring infection.<br>Informing public health.</h1>
+    <p class="home-intro">We develop methods to measure infectious disease burden, including infections missed by routine surveillance. We combine antibody data, field studies, and open-source tools to help guide public health decisions.</p>
+    <p class="home-leadership">Led by Dr. Kristen Aiemjoy at the University of California, Davis School of Medicine, and Dr. Ezra Morrison at Western Washington University.</p>
+    <div class="home-actions">
+      <a class="home-button" href="team.html">Meet our team <span aria-hidden="true">→</span></a>
+      <a class="home-text-link" href="software.html">Explore our tools <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <figure class="home-hero-photo">
+    <a class="home-photo-link" href="figures/CaT-serocalculator workshop 2026.jpg" data-photo data-caption="Our recent serocalculator workshop, held alongside the Coalition Against Typhoid meeting in Phnom Penh, Cambodia, in 2026, welcomed participants from 17 countries." aria-label="Enlarge the Phnom Penh workshop photo">
+      <img src="figures/serocalculator-phnom-penh-2026.jpg" alt="Participants from 17 countries at the serocalculator workshop in Phnom Penh, Cambodia" width="1800" height="1114" fetchpriority="high" decoding="async">
+    </a>
+    <figcaption>Our recent serocalculator workshop, held alongside the Coalition Against Typhoid meeting in Phnom Penh, Cambodia, in 2026, welcomed participants from 17 countries.</figcaption>
+  </figure>
+</section>
 
+<section class="home-section" aria-labelledby="research-heading">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">Our research</p>
+      <h2 id="research-heading">From antibody measurements to better surveillance</h2>
+    </div>
+  </div>
+  <div class="home-research-grid">
+    <article class="home-research-card">
+      <h3>Antibodies as evidence</h3>
+      <p>Use antibody responses to understand the burden of enteric fever, scrub typhus, melioidosis, shigella and cholera infections.</p>
+    </article>
+    <article class="home-research-card">
+      <h3>Surveillance in the field</h3>
+      <p>Work with partners in South Asia, Southeast Asia, sub-Saharan Africa, and Latin America to study infection in communities.</p>
+    </article>
+    <article class="home-research-card">
+      <h3>Methods anyone can use</h3>
+      <p>Develop open-source statistical methods and software to translate antibody data into estimates of infection.</p>
+    </article>
+  </div>
+</section>
 
- Our research group is based at the University of California, Davis, and is led by Drs. Kristen Aiemjoy and Ezra Morrison. We are supported by US National Institutes of Health,  the Bill and Melinda Gates Foundation and the Department of Defense. We collaborate with partners around the world, including in South Asia, Southeast Asia, Sub-Saharan Africa, and Latin America. 
- 
- We are always looking for new collaborators and students. If you are interested in working with us, please check out our [opportunities page](opportunities.qmd) or reach out to us at [ucdserg@ucdavis.edu](mailto:ucdserg@ucdavis.edu). 
+<section class="home-section" aria-labelledby="publications-heading">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">Recent work</p>
+      <h2 id="publications-heading">Latest publications</h2>
+      <p>Recent published papers from the group.</p>
+    </div>
+    <a class="home-text-link" href="publications.html">View all publications <span aria-hidden="true">→</span></a>
+  </div>
+```
+
+:::{#latest-publications}
+:::
 
 ```{=html}
-<div class="photo-album">
-<div class="photo-album-container" tabindex="0" role="region" aria-label="Photo album">
+</section>
 
- <div class="photo-item">
-    <img src="figures/sam-krista-csid-thailand.jpg" alt="CSID 2025">
-    <div class="photo-caption"> Krista and Sam contribution to the Open Software Tools for Climate Sensitivite Infectious Diseases (CSID) held in Kanchnaburi, Thailand, 2025 </div>
+<section class="home-section" aria-labelledby="photos-heading">
+  <div class="home-section-heading">
+    <div>
+      <p class="home-eyebrow">Our community</p>
+      <h2 id="photos-heading">Research in action</h2>
+      <p>Field studies, workshops, and collaborations around the world. Select a photo to enlarge it.</p>
+    </div>
   </div>
-  
-  
-      <div class="photo-item">
-    <img src="figures/krista-aprc4.jpg" alt="aprc4">
-    <div class="photo-caption"> Krista presenting at the Asia Pacific Rickettsia Conference (APRC4) - Penang Malaysia, 2025 </div>
+```
+
+:::{#group-photos}
+:::
+
+```{=html}
+</section>
+
+<section class="home-join" aria-labelledby="join-heading">
+  <div>
+    <p class="home-eyebrow">Work with us</p>
+    <h2 id="join-heading">Bring your curiosity.</h2>
+    <p>Our research mentorship program welcomes UC Davis undergraduate and master's students from different disciplines. Explore opportunities to learn with us or get in touch about a collaboration.</p>
   </div>
-  
-  
-    <div class="photo-item">
-    <img src="figures/kristen-donating blood.jpg" alt="Blood donation">
-    <div class="photo-caption"> Kristen donating blood after a blood collection event for the SURFACE (Surveillance for Fever in Amnat Charoen) study in Thailand </div>
+  <div class="home-actions">
+    <a class="home-button" href="opportunities.html">Student opportunities <span aria-hidden="true">→</span></a>
+    <a class="home-text-link" href="mailto:ucdserg@ucdavis.edu">Contact the group <span aria-hidden="true">→</span></a>
   </div>
-  
-      <div class="photo-item">
-    <img src="figures/kristina-astmh.jpg" alt="astmh">
-    <div class="photo-caption"> Kristina Presenting at ASTMH - Toronto, Canada, 2025 </div>
-  </div>
-  
-    <div class="photo-item">
-    <img src="figures/sam-surface teting.jpg" alt="sam dbs">
-    <div class="photo-caption"> Sam Collecting Dried Blood Spots for the SURFACE (Surveillance for Fever in Amnat Charoen) study in Thailand  </div>
-  </div>
-  
-      <div class="photo-item">
-    <img src="figures/krista-kristen-ntds.jpg" alt="ntdss">
-    <div class="photo-caption"> Krista and Kristen hoping to put scrub typhus on the WHO's list of recognized Neglected Tropical Diseases  </div>
-  </div>
-  
-  <div class="photo-item">
-    <img src="figures/serocalculator_kigali.jpg" alt="Serocalculator workshop participants from 19 countries in Kigali, Rwanda, 2023">
-    <div class="photo-caption">2023 workshop on 'Serocalculator' adjacent to the Coalition Against Typhoid Meeting in Kigali, Rwanda. Participants were from 19 countries</div>
-  </div>
-  
-  
-</div>
-</div>
+</section>
+
+<p class="home-support">Our work is supported by the US National Institutes of Health, the Bill and Melinda Gates Foundation, and the Department of Defense.</p>
+
+<dialog class="home-photo-dialog" aria-labelledby="photo-dialog-caption">
+  <button type="button" class="home-photo-close" aria-label="Close photo">Close <span aria-hidden="true">×</span></button>
+  <img alt="">
+  <p id="photo-dialog-caption"></p>
+</dialog>
+<script src="home-gallery.js" defer></script>
 ```

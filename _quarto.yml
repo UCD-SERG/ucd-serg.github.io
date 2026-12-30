@@ -26,6 +26,8 @@ format:
       light: cosmo
       dark: darkly
     css: styles.css
+    title-block-style: plain
+    title-block-banner: false
     toc: true
 
 editor: source

@@ -11,13 +11,38 @@ dois <- dois_df |> dplyr::pull(DOI)
 is_preprint <- grepl("preprint", dois_df$nickname, ignore.case = TRUE)
 categories <- ifelse(is_preprint, "preprint", "")
 
+# Accepted papers retain their preprint links until a journal DOI is available.
+in_press <- read.csv("papers/in-press.csv")
+doi_ids <- sub("^https?://(dx\\.)?doi.org/", "", trimws(dois))
+in_press_index <- match(tolower(doi_ids), tolower(in_press$DOI))
+categories[!is.na(in_press_index)] <- "in-press"
+
 bibtex_entries <-
   cr_cn(dois, format = "bibtex") |>
   unlist() |>
   stringr::str_trim(side = "left") |>
   normalize_bibtex_months()
 
+# Preserve journal corrections when registration metadata names the publisher.
+journal_overrides <- read.csv("papers/journal-overrides.csv")
+journal_index <- match(tolower(doi_ids), tolower(journal_overrides$DOI))
+for (i in which(!is.na(journal_index))) {
+  bibtex_entries[[i]] <- set_publication_journal(
+    bibtex_entries[[i]], journal_overrides$journal[[journal_index[[i]]]]
+  )
+}
+
+for (i in which(!is.na(in_press_index))) {
+  bibtex_entries[[i]] <- mark_in_press(
+    bibtex_entries[[i]], in_press$journal[[in_press_index[[i]]]]
+  )
+}
+
+# Reuse saved abstracts and look up new ones by DOI using Europe PMC/Crossref.
+abstracts <- update_publication_abstracts(dois)
+
 bibtex_entries |>
   cat(file = "publications.bib")
 
-bibtex_entries |> create_pub_listing(categories = categories)
+bibtex_entries |> create_pub_listing(categories = categories,
+                                     abstracts = abstracts)

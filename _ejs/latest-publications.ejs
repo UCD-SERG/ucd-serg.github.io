@@ -1,0 +1,27 @@
+```{=html}
+<div class="home-publications-grid">
+  <% for (const item of items) {
+    const categories = item.categories || [];
+    const isPreprint = categories.includes('preprint');
+    const isInPress = item.status === 'in press';
+    const status = isInPress ? 'In press' : isPreprint ? 'Preprint' : 'Published';
+    const statusClass = isInPress ? 'in-press' : isPreprint ? 'preprint' : 'published';
+    const title = item['citation-title'] || item.title;
+    const titleField = item['citation-title-parts'];
+    const titleParts = Array.isArray(titleField) ? titleField : [{text: title, italic: false}];
+    const date = /^(\d{4})(?:-(\d{2}))?/.exec(String(item.issued || ''));
+    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    const dateLabel = date ? (date[2] ? months[Number(date[2]) - 1] + ' ' : '') + date[1] : '';
+    const journal = item['container-title'] || item.publisher || '';
+  %>
+  <article class="home-publication">
+    <div class="home-publication-meta">
+      <span class="home-status home-status-<%= statusClass %>"><%= status %></span>
+      <% if (dateLabel) { %><span><%= dateLabel %></span><% } %>
+    </div>
+    <h3><a href="<%= item.path %>"><% for (const part of titleParts) { %><% if (part.italic) { %><i><%= part.text %></i><% } else { %><%= part.text %><% } %><% } %></a></h3>
+    <% if (journal) { %><p class="home-publication-journal"><%= journal %></p><% } %>
+  </article>
+  <% } %>
+</div>
+```
