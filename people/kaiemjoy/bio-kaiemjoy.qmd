@@ -22,7 +22,7 @@ subtitle: "Assistant Professor of Epidemiology"
 institution: "UC Davis · Mahidol University"
 ---
 
-[Download CV (PDF)](aiemjoy_cv.pdf){.about-link .profile-cv-link download=""}
+[Download CV (PDF)](aiemjoy_cv.pdf){.about-link download=""}
 
 Kristen Aiemjoy is an Assistant Professor of Epidemiology in the Department of Public Health Sciences at the UC Davis School of Medicine. 
 She is also an Adjunct Assistant Professor in the Faculty of Tropical Medicine at Mahidol University and is affiliated with the Mahidol Oxford Tropical Medicine Research Unit (MORU).

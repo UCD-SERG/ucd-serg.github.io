@@ -1,24 +1,20 @@
 - order: 1
   title: Krista, Kristina, and Kristen attend the Tropical Medicine Microbiology and Immunology Research Network Meeting (TRN) in Phra Nakhon Si Ayutthaya, Thailand, December 2026.
   image: figures/home/trn-ayutthaya-2026.jpg
-  full-image: figures/TRN-Ayuthuya.jpg
   alt: TRN meeting participants in Phra Nakhon Si Ayutthaya, Thailand, December 2026
   fit: contain
 - order: 2
   title: Kristen trying to use black plates to look for chiggers in Chiang Rai. It takes a lot of patience!
   image: figures/home/chigger-black-plates-chiang-rai.jpg
-  full-image: figures/Kristen-chigger black plating.jpg
   alt: Kristen using a black plate to look for chiggers during fieldwork in Chiang Rai
 - order: 3
   title: Kristen and colleagues at AFRIMS presenting to the Chiang Rai Province Community Ethics Advisory Board about an upcoming chigger and serosurveillance project.
   image: figures/home/chiang-rai-ethics-board.jpg
-  full-image: figures/ChiangRaiEthicsBoard.JPG
   alt: Kristen and AFRIMS colleagues with the Chiang Rai Province Community Ethics Advisory Board
   fit: contain
 - order: 4
   title: Kristen, Krista, and Kristina presenting at the Joint International Tropical Medicine Meeting in Bangkok, Thailand, 2026.
   image: figures/jitmm-2026.jpg
-  full-image: figures/JITMM-KKK.jpg
   alt: Kristen, Krista, and Kristina at JITMM 2026 in Bangkok
 - order: 5
   title: Kristen and Sam catching rodents in northern Thailand to optimize scrub typhus surveillance.
@@ -27,36 +23,29 @@
 - order: 6
   title: Krista and Sam contributing to the Open Software Tools for Climate-Sensitive Infectious Diseases meeting in Kanchanaburi, Thailand, 2025.
   image: figures/home/csid-thailand-2025.jpg
-  full-image: figures/sam-krista-csid-thailand.jpg
   alt: Krista and Sam at the climate-sensitive infectious diseases meeting in Thailand
 - order: 7
   title: Krista presenting at the Asia Pacific Rickettsia Conference in Penang, Malaysia, 2025.
   image: figures/home/aprc-2025.jpg
-  full-image: figures/krista-aprc4.jpg
   alt: Krista presenting at the Asia Pacific Rickettsia Conference
 - order: 8
   title: Kristen donating blood after a collection event for the SURFACE study in Thailand.
   image: figures/home/blood-donation-surface.jpg
-  full-image: figures/kristen-donating blood.jpg
   alt: Kristen donating blood after a SURFACE study collection event in Thailand
 - order: 9
   title: Kristina presenting at the American Society of Tropical Medicine and Hygiene meeting in Toronto, Canada, 2025.
   image: figures/home/astmh-2025.jpg
-  full-image: figures/kristina-astmh.jpg
   alt: Kristina presenting her research at the tropical medicine meeting in Toronto
 - order: 10
   title: Sam collecting dried blood spots for the SURFACE study in Thailand.
   image: figures/home/surface-dbs.jpg
-  full-image: figures/sam-surface teting.jpg
   alt: Sam collecting dried blood spots for the SURFACE study
 - order: 11
   title: Krista and Kristen advocating for scrub typhus to join the WHO list of recognized neglected tropical diseases.
   image: figures/home/scrub-typhus-advocacy.jpg
-  full-image: figures/krista-kristen-ntds.jpg
   alt: Krista and Kristen advocating for recognition of scrub typhus
 - order: 12
   title: Participants from 19 countries at the serocalculator workshop alongside the Coalition Against Typhoid meeting in Kigali, Rwanda, 2023.
   image: figures/home/serocalculator-kigali-2023.jpg
-  full-image: figures/serocalculator_kigali.jpg
   alt: Serocalculator workshop participants from 19 countries in Kigali, 2023
   fit: contain

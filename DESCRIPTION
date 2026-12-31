@@ -12,9 +12,7 @@ Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Imports: 
     bibtex,
-    curl,
     glue,
-    jsonlite,
     rcrossref,
     stringr,
     xml2,

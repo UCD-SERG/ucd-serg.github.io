@@ -1,6 +1,11 @@
 # taken from
 # https://github.com/mcanouil/mickael.canouil.fr/blob/main/publications.r # nolint: line_length_linter
 
+normalize_publication_doi <- function(doi) {
+  tolower(sub("^https?://(dx\\.)?doi\\.org/", "", trimws(doi),
+              ignore.case = TRUE))
+}
+
 normalize_bibtex_months <- function(entries) {
   # Crossref can emit full month names (and "Sept"); Pandoc only retains
   # the month when BibTeX uses a standard three-letter month macro.
@@ -123,12 +128,10 @@ mark_in_press <- function(entry, journal) {
     ),
     "", entry, ignore.case = TRUE, perl = TRUE
   )
+  entry <- set_publication_journal(entry, journal)
   sub(
     "\\s*}\\s*$",
-    paste0(
-      ", journal={", journal, "}, ",
-      "note={In press; DOI links to preprint}, pubstate={inpress}}"
-    ),
+    ", note={In press; DOI links to preprint}, pubstate={inpress}}",
     entry
   )
 }
@@ -203,7 +206,7 @@ create_pub_listing <- function(bib = bibtex::read.bib(bib_file),
                                author = "Canouil",
                                highlight = seq_along(bibtex_entries) < 3, # nolint: line_length_linter
                                categories = NULL,
-                               abstracts = list()) {
+                               pmids = character()) {
   articles <- lapply(
     X = bib[bib != ""],
     FUN = function(ibib) {
@@ -258,16 +261,10 @@ create_pub_listing <- function(bib = bibtex::read.bib(bib_file),
       }
       fields <- strsplit(yaml::as.yaml(citation), "\n", fixed = TRUE)[[1]]
       article <- c(article, paste0("  ", fields))
-      metadata <- if (!is.null(data$doi)) {
-        abstracts[[tolower(data$doi)]]
-      } else {
-        NULL
-      }
-      if (length(metadata) > 0L) {
-        metadata <- metadata[!names(metadata) %in% names(data)]
-        if (length(metadata) > 0L) {
-          fields <- strsplit(yaml::as.yaml(metadata), "\n", fixed = TRUE)[[1]]
-          article <- c(article, paste0("  ", fields))
+      if (is.null(data$pmid) && !is.null(data$doi)) {
+        pmid <- unname(pmids[normalize_publication_doi(data$doi)])
+        if (length(pmid) == 1L && !is.na(pmid) && grepl("^[0-9]+$", pmid)) {
+          article <- c(article, paste0("  pmid: '", pmid, "'"))
         }
       }
       article

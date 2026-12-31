@@ -43,10 +43,6 @@
   path: https://doi.org/10.64898/2026.11.25.26368987
   highlight: 0
   categories: [preprint]
-  abstract: "Background: The Democratic Republic of the Congo (DRC) lacks population-based estimates of the incidence of typhoidal Salmonella infection, despite clinical and mortality evidence of a high burden, and has yet to introduce typhoid conjugate vaccine (TCV). We estimated seroincidence in conflict-affected Angumu Health Zone, Ituri Province. Methods: We conducted a cross-sectional serosurvey across 14 health areas within an operational malaria intervention survey in April-May 2024. Seroincidence was estimated from IgA responses to haemolysin E (HlyE) in dried blood spots (DBS) with models of post-infection antibody decay. Seropositivity was the proportion of participants with HlyE IgA at or above a cut-off indicating recent infection. Estimates were weighted by intervention-zone population. Findings: We included 2586 participants from 582 households. Overall IgA seroincidence was 25 infections per 1000 person-years (95% CI 22-29), peaking in children younger than 2 years (91, 95% CI 46-180) and exceeding 20 per 1000 person-years in every older age group. The differences in age-standardised seroincidence by sex (28 in male and 22 in female participants, p=0.051) and by self-reported typhoid history among participants aged 5 years or older (p>0.99) were not statistically significant. HlyE IgA seropositivity was 3.1% (95% CI 2.4-4.0), with smoothed seropositivity ranging from 2.4% to 7.2% across the study area. Interpretation: These findings indicate substantial typhoidal Salmonella transmission in Angumu that clinical surveillance alone could not detect. Among children, seroincidence was higher than in serosurveys in Nepal but lower than in Bangladesh and Pakistan, and among adults it was lower than in all three. Because seroincidence includes mild and asymptomatic infections, it cannot be mapped directly onto WHO clinical-incidence thresholds for TCV introduction. Integrating DBS serosurveillance into an existing household survey was operationally feasible. These findings support consideration of targeted TCV introduction in similarly under-surveilled, high-transmission settings in eastern DRC. Funding: Médecins Sans Frontières, Operational Centre Geneva."
-  abstract-source: "https://doi.org/10.64898/2026.11.25.26368987"
-  abstract-kind: "full"
-  abstract-license: "https://creativecommons.org/licenses/by/4.0/"
   citation-authors: ["Polonsky J", "Grout L", "Maiga M", "Gacheru B", "Alcoba G", "Nkemenang P", "Lunguya O", "Azman AS", "Gakima P", "Incerti A", "Gignoux E", "Aiemjoy K", "Seidman JC", "Ciglenecki I", "Charles RC"]
   citation-title: "Seroincidence of Typhoidal Salmonella Infection in Eastern Democratic Republic of the Congo: a Population-Based Cross-Sectional Serosurvey"
   citation-title-parts: [{"text": "Seroincidence of Typhoidal Salmonella Infection in Eastern Democratic Republic of the Congo: a Population-Based Cross-Sectional Serosurvey", "italic": false}]
@@ -85,10 +81,6 @@
   path: https://doi.org/10.64898/2026.08.28.26361601
   highlight: 0
   categories: [preprint]
-  abstract: "ABSTRACT Background Scrub typhus, an acute bacterial infection caused by Orientia tsutsugamushi , is an important, under-recognized etiology of febrile illness in South Asia. Accurate surveillance for scrub typhus in Nepal is challenging due to non-specific symptoms and limited diagnostic tools. Methods We conducted a representative school-based cross-sectional serosurvey in Kavrepalanchok and Dolakha, Nepal between November 2021 and April 2022 using two-stage sampling, we randomly selected 13 public schools and then up to 100 children aged 4-18 years per school. We collected capillary blood samples and tested for IgG responses to Orientia tsutsugamushi -derived recombinant 56-kDa antigen using commercially available ELISA kits. We estimated seroincidence rates using previously-published models of antibody decay dynamics from confirmed scrub typhus cases. We compared seroincidence to seroprevalence estimates using cutoffs derived from Gaussian finite mixture models applied to the study population. Results We enrolled a total of 827 children (participation rate: 94.8%). The median age was 10 years (IQR: 8–13), and 53.08% of the participants were female. The overall seroincidence rate was 6.3 new infections per 1000 person-years (95% CI: 4.7- 8.4), and the rate was slightly higher in peri-urban Kavrepalanchok (7.3; 95% CI: 4.9 - 10.3) compared with rural Dolakha (5.3; 95% CI: 3.3 - 8.5). Seroincidence increased with age, from 3.6 new infections per 1000 person-years (95% CI: 1.4- 9.7) among children aged 4- 7 years to 9.4 (95% CI: 6.2-14.3) among children aged 14-18 years. Seroincidence was higher in females (8.3; 95% CI: 5.9 -11.8) than in males (4.1; 95% CI: 2.4 - 6.9) (p=0.02). The overall seroprevalence was 6.5% (95% CI: 4.9–8.4) and followed a similar age and geographic trend to the seroincidence rate. Discussion Our findings reveal a substantial burden of pediatric scrub typhus in the Kavrepalanchok and Dolakha districts of Nepal. Seroincidence increased with age and was higher among females. School-based serosurveys offer an efficient sampling frame to rapidly assess population-level scrub typhus transmission intensity among children and adolescents, though may not represent out-of-school populations."
-  abstract-source: "https://doi.org/10.64898/2026.08.28.26361601"
-  abstract-kind: "full"
-  abstract-license: "https://creativecommons.org/licenses/by/4.0/"
   citation-authors: ["Naga SR", "Shahi SB", "Gosain S", "Maharjan M", "Katuwal N", "Morrison E", "Andrews J", "Shrestha R", "Tamrakar D", "Aiemjoy K"]
   citation-title: "Characterizing the Burden of Scrub Typhus in Nepalese Children using Representative School-Based Cross-Sectional Serosurveys"
   citation-title-parts: [{"text": "Characterizing the Burden of Scrub Typhus in Nepalese Children using Representative School-Based Cross-Sectional Serosurveys", "italic": false}]
@@ -209,9 +201,6 @@
   path: https://doi.org/10.64898/2026.08.03.26359548
   highlight: 1
   categories: [preprint]
-  abstract: "Background Shigella causes an estimated 200 million infections annually, disproportionately affecting children in low- and middle-income countries. Accurate incidence measurement…"
-  abstract-source: "https://doi.org/10.64898/2026.08.03.26359548"
-  abstract-kind: "preview"
   citation-authors: ["Lee KH", "Munroe C", "Khan AI", "Chowdhury F", "Schildhauer S", "Desilets N", "Seidman JC", "Ryan ET", "Bhuiyan MTR", "Qadri F", "Aiemjoy K", "Morrison DE", "Charles RC"]
   citation-title: "Antibody Kinetics Following Confirmed Shigella Infection: A Longitudinal Study in Dhaka, Bangladesh"
   container-title: medRxiv
@@ -255,9 +244,6 @@
   path: https://doi.org/10.1101/2025.06.04.25328941
   highlight: 0
   categories: [in-press]
-  abstract: "Motivation: Seroincidence-the rate of new infections in a population-is a key measure for understanding pathogen transmission dynamics and informing public health action. Estimating seroincidence from cross- sectional data is complicated by antibody waning, cross-reactivity, and individual heterogeneity in antibody responses. Implementation: serocalculator is an open-source R package that uses a likelihood-based framework incorporating antibody decay models, biological variability, and measurement noise to estimate seroincidence rates from cross- sectional serological data. General features: The package supports overall and stratified seroincidence estimation using single or multiple biomarkers. It requires three inputs: (1) a pre-estimated seroresponse model characterizing post-infection antibody waning; (2) noise parameters capturing biological and assay-related variability; and (3) quantitative antibody responses from a cross-sectional survey. It is computationally efficient, well-documented, and includes a point-and-click R Shiny interface. These features promote usability across research and public health. Availability: The package serocalculator is freely available on CRAN, with development versions on GitHub."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/40502584/"
   pmid: "40502584"
   citation-authors: ["Lai KW", "Orwa C", "Seidman JC", "Garrett DO", "Saha SK", "Tamrakar D", "Qamar FN", "Charles RC", "Andrews JR", "Teunis P", "Aiemjoy K", "Morrison DE"]
   citation-title: "Serocalculator, an R Package for Estimating Seroincidence from Cross-Sectional Serological Data"
@@ -316,9 +302,6 @@
   path: https://doi.org/10.64898/2026.08.03.26359544
   highlight: 0
   categories: [preprint]
-  abstract: "ABSTRACT Background Enteric fever, caused by Salmonella enterica serovars Typhi and Paratyphi, remains a major cause of morbidity in low-…"
-  abstract-source: "https://doi.org/10.64898/2026.08.03.26359544"
-  abstract-kind: "preview"
   citation-authors: ["Aiemjoy K", "Seidman JC", "Arzika AM", "Maliki R", "Abdou A", "Morrison DE", "Lai KW", "Garrett DO", "Munroe C", "Gonzalez A", "Sukri L", "Lebas E", "Cook C", "Arnold BF", "Lietman TM", "Neuzil KM", "Andrews JR", "Keenan JD", "Charles RC"]
   citation-title: "Effect of Five Years of Biannual Azithromycin Mass Drug Administration on Enteric Fever Seroincidence in Niger: A Randomized Control Trial"
   container-title: medRxiv
@@ -363,9 +346,6 @@
   path: https://doi.org/10.64898/2026.07.14.26357903
   highlight: 0
   categories: [in-press]
-  abstract: "ABSTRACT Background Dengue is intensifying globally due to climate change, urbanization, and land use changes. In Nepal, dengue has expanded…"
-  abstract-source: "https://doi.org/10.64898/2026.07.14.26357903"
-  abstract-kind: "preview"
   citation-authors: ["Shrestha A", "Thapa M", "Shrestha S", "Tamrakar S", "Ranjitkar U", "Katuwal N", "Shahi SB", "Naga SR", "Andrews JR", "Shrestha R", "Aiemjoy K", "Tamrakar D"]
   citation-title: "Rising Dengue Burden in High-Altitude Central Nepal: Evidence from a Population-Based Longitudinal Serosurvey, 2019-2023"
   citation-title-parts: [{"text": "Rising Dengue Burden in High-Altitude Central Nepal: Evidence from a Population-Based Longitudinal Serosurvey, 2019-2023", "italic": false}]
@@ -418,9 +398,6 @@
   date: "2026-09"
   path: https://doi.org/10.1371/journal.pntd.0014691
   highlight: 0
-  abstract: "INTRODUCTION: Enteric fever, caused by Salmonella enterica serovars Typhi and Paratyphi, remains an important cause of febrile illness in low- and middle-income countries (LMIC). However, the exact burden is difficult to estimate due to limitations in diagnosis and surveillance. METHODS: Samples from a representative cross-sectional household serosurvey in rural western Cambodia were used to estimate enteric fever seroincidence among children and young adults. Participants were enrolled between April 7 and December 10, 2023, and 529 samples from individuals aged 5-25 years were analysed. Using IgA and IgG responses to hemolysin E antigen and established models of antibody decay after infection, we estimated seroincidence, conveying the rate of new infection in the population over time. RESULTS: The overall enteric fever seroincidence rate was 161.8/1,000 person-years (95%CI: 147.5, 177.5). Among children 5-15 years, it ranged between 149.5 (95%CI: 120.8, 185.1) and 239.0 (95%CI:188.7, 302.7) across districts. Seroincidence was higher among children 5-15 years from households with unimproved drinking water sources or sanitation facilities, and in districts with a higher proportion of households with unimproved WASH. CONCLUSION: These findings potentially support the introduction of the typhoid conjugate vaccine in rural western Cambodia. However, additional data on the relative contribution of S. Typhi versus S. Paratyphi is needed. We also demonstrate seroincidence as an adjunctive valuable surveillance tool in LMICs where facility-based surveillance may be inadequate."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/42685141/"
   pmid: "42685141"
   citation-authors: ["Zhang M", "Saiprom N", "Tripura R", "Dysoley L", "Chanpheakdey P", "Moul V", "Chandna A", "Batty EM", "Lee SJ", "Maude RJ", "Day NPJ", "Peto TJ", "Chantratita N", "Charles R", "Lubell Y", "Aiemjoy K"]
   citation-title: "Estimating Enteric Fever Seroincidence in Rural Western Cambodia: Findings from a Population-Based Cross-Sectional Serosurvey"
@@ -468,9 +445,6 @@
   date: "2026-08"
   path: https://doi.org/10.1016/j.lanmic.2026.101450
   highlight: 0
-  abstract: "BACKGROUND: Melioidosis is a life-threatening infectious disease caused by Burkholderia pseudomallei, endemic to southeast Asia and northern Australia. Serological tests targeting haemolysin co-regulated protein 1 (Hcp1) and O-polysaccharide (OPS) antigens have shown promise for diagnosis and surveillance, but their interpretation is limited by an incomplete understanding of antibody persistence following infection. To address this gap, we aimed to characterise post-infection decay dynamics of Hcp1 and OPS-specific IgG and IgA antibodies to improve diagnostic interpretation and population-level seroepidemiological inference. METHODS: We conducted a retrospective cohort study using previously collected samples from two cohorts of patients with culture-confirmed B pseudomallei infection and healthy blood donors recruited from three tertiary hospitals in northeast Thailand (Mukdahan Hospital, Roi-Et Hospital, and Surin Hospital). Inclusion criteria were age 15 years or older for cohort 1 and 18 years or older for cohort 2, and hospitalisation history with microbiologically confirmed B pseudomallei infection from any clinical specimen. Exclusion criteria for both cohorts included pregnancy, receipt of palliative care, or incarceration. Whole blood samples were collected at enrolment and on days 5, 12, and 28 and at months 3 and 12. Clinical and demographic data were collected through medical record review and patient interviews. We measured IgA and IgG antibody responses to Hcp1 and OPS antigens using kinetic and endpoint ELISAs. Diagnostic accuracy was evaluated at enrolment and day 28 using receiver operating characteristic curves, with optimal cutoffs determined using Youden's J statistic. Joint cutoffs for antigen-isotype pairs were optimised by evaluating all pairwise threshold combinations and selecting those maximising balanced accuracy. Antibody dynamics were modelled using Bayesian hierarchical two-phase modified predator-prey models that captured the exponential rise during active infection and non-exponential decay following pathogen clearance, both in the overall cohort and in analyses stratified by diabetes status. FINDINGS: We tested 656 samples from 142 patients with melioidosis and 76 healthy blood donors enrolled between Dec 30, 2015, and July 13, 2022. The median patient age was 54 years (IQR 46-61); 99 (70%) of 142 patients were male, and 98 (69%) of 142 had diabetes. Areas under the receiver operating characteristic curves (AUCs) for each antigen-isotype combination at enrolment ranged from 0.89 to 0.98 and were comparable between kinetic and endpoint assays (difference </=0.1 AUC); the kinetic ELISA provided a broader dynamic range at high antibody concentrations, where endpoint assay values reached saturation. Modelled median antibody responses remained above the Youden diagnostic threshold for more than 1 year for all antigen-isotype combinations. OPS IgG had the highest diagnostic accuracy at enrolment (AUC=0.93, 95% CI 0.90-0.96); however, modelled median antibody responses remained elevated above the Youden threshold for 902 days (approximately 2.5 years). A higher joint cutoff for OPS IgA and IgG improved accuracy and reduced the modelled duration of positivity to less than 1 year. People with diabetes had higher peak responses and slower decay rates across most antigen-isotype combinations. INTERPRETATION: Modelled OPS- specific and Hcp1-specific antibody responses show rapid increases following infection and gradual decay over the subsequent year; these dynamics can be used to estimate population-level incidence rates. Clinically, persistent antibody positivity may reduce diagnostic specificity in endemic settings by detecting past rather than recent infections. Joint antigen cutoffs might improve sensitivity and specificity at clinical presentation. FUNDING: US National Institutes of Health, Defense Threat Reduction Agency, and Wellcome Trust UK."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/42607693/"
   pmid: "42607693"
   citation-authors: ["Saiprom N", "Nimnuan-ngam S", "Phunpang R", "Schildhauer SH", "Morrison E", "Tandhavanant S", "Chandna A", "Sengyee S", "West TE", "Burtnick MN", "Brett PJ", "Chantratita N", "Aiemjoy K"]
   citation-title: "Antibody Dynamics after Melioidosis Infection in Thailand: A Retrospective Cohort Study"
@@ -555,9 +529,6 @@
   date: "2026-08"
   path: https://doi.org/10.3201/eid3208.250753
   highlight: 0
-  abstract: "Existing methods to identify patients infected with Salmonella enterica serovar Typhi or Paratyphi are not adequately accurate, affordable, or efficient. We evaluated the performance of antibodies to Salmonella Typhi hemolysin E (HlyE) and lipopolysaccharide (LPS) in Bangladesh, Nepal, and Pakistan for enteric fever case identification. We measured plasma concentrations of HlyE and LPS IgA in blood culture-confirmed enteric fever case-patients and in febrile controls with laboratory-confirmed alternative etiologies. Combining LPS and HlyE IgA discriminated enteric fever cases from other febrile illnesses with an area under the receiver operating characteristic curve (AUC) of 0.93 (specificity 86% at a fixed 90% sensitivity). LPS IgA alone performed nearly as well (AUC 0.92). In children <5 years of age, the combined biomarkers outperformed either biomarker alone (AUC 0.96 vs. 0.94 for HlyE, 0.93 for LPS). Our findings support use of HlyE and LPS IgA-based assays for enteric fever diagnosis in endemic settings."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/42521461/"
   pmid: "42521461"
   citation-authors: ["Seidman JC", "Aiemjoy K", "Adnan M", "Dehraj IF", "Iqbal J", "Iqbal K", "Irfan S", "Islam N", "Kabir MS", "Katuwal N", "Maria N", "Memon MA", "Munira SJ", "Naga SR", "Pradhan S", "Sarkar A", "Shrestha R", "Shrestha S", "Al Sium SM", "Vaidya K", "Morrison DE", "Carter AS", "Saha S", "Tamrakar D", "Yousafzai MT", "Garrett DO", "Luby SP", "Qamar FN", "Saha S", "Andrews JR", "Charles RC"]
   citation-title: "Use of Salmonella enterica Serovar Typhi Hemolysin E and Lipopolysaccharide IgA to Identify Enteric Fever Cases, South Asia"
@@ -611,9 +582,6 @@
   date: "2026-04"
   path: https://doi.org/10.1093/ofid/ofag197
   highlight: 0
-  abstract: "Background: Enteric fever, caused by Salmonella Typhi or Paratyphi, is a major public health issue in low- and middle-income countries. Accurate burden estimation is hampered by limited microbiological facilities and low sensitivity of blood-culture tests. Serosurveillance offers a scalable alternative to address these challenges. This study estimated the seroincidence of enteric fever in Bangladesh using cross-sectional rapid serosurveys. Methods: School-based surveys (January-June 2022) were conducted in Chattogram, Dinajpur, Sylhet, Satkhira, and Faridpur, and community-based surveys (July 2019-November 2021) were conducted in Dhaka and Mirzapur. Blood samples (dried blood spots or venous blood) were collected and tested for anti-hemolysin E IgG responses using a kinetic enzyme-linked immunosorbent assay. Seroincidence was estimated using a maximum likelihood approach based on peak antibody titers and decay rates, modeled from blood-culture confirmed enteric fever cases in Bangladesh. Findings: A total of 2969 participants aged 0-22 years were enrolled, with 75.5% aged 5-15 years. Seroincidence rates (per 100 person-years) were highest in Dhaka (33.1; 95% confidence interval [CI], 29.0-37.9), followed by Mirzapur (19.5; 95% CI, 17.4-21.7) and Chattogram (17.1; 95% CI, 15.0-19.4), and the lowest in Faridpur (11.1; 95% CI, 9.6-12.7). The under 5 age group exhibited higher rates in Dhaka (40.3; 95% CI, 32.1-50.7) and Mirzapur (26.1; 95% CI, 21.0-32.4) compared to older age groups. Seroincidence was higher in areas with higher population density. Conclusions: This study highlights a substantial burden of enteric fever infections across Bangladesh. These provide important evidence to guide post-introduction monitoring and optimization of the typhoid conjugate vaccine program in the national immunization schedule."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/42078191/"
   pmid: "42078191"
   citation-authors: ["Munira SJ", "Kanon N", "Islam N", "Kabir MS", "Sarkar A", "Polash SA", "Rahman H", "Carter AS", "Charles RC", "Andrews JR", "Luby SP", "Aiemjoy K", "Garrett DO", "Saha SK", "Seidman JC", "Saha S"]
   citation-title: "Estimating Enteric Fever Seroincidence in Bangladesh using Rapid Serosurveys"
@@ -667,9 +635,6 @@
   date: "2026-03"
   path: https://doi.org/10.3201/eid3203.250469
   highlight: 0
-  abstract: "Enteric fever, caused by Salmonella enterica serovars Typhi and Paratyphi, results in high rates of illness and death globally. The lack of reliable diagnostic assays limits surveillance, leading to major gaps in understanding the population-level burden in low- and middle-income countries. We applied a novel serologic tool measuring IgG responses to hemolysin E to assess typhoidal Salmonella infection rates in children from 4 communities: 2 in western Kenya (Kisumu and Chulaimbo) and 2 in coastal Kenya (Ukunda and Msambweni). We found a substantially higher enteric fever seroincidence rate in coastal Kenya (37/100 person-years) than in western Kenya (3.6/100 person-years). We found a higher seroincidence rate in households with nonpiped water and lower incomes and in neighborhoods with higher population density. Our findings contribute to Kenya's limited enteric fever surveillance data, especially in the coastal regions. Such information underscores the need for public health interventions, such as typhoid conjugate vaccine introduction, in Kenya."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/41863782/"
   pmid: "41863782"
   citation-authors: ["Khan A", "Kamenskaya P", "Rezende I", "Mutuku FM", "Ndenga B", "Jembe Z", "Maina P", "Chebii P", "Ronga C", "Okuta V", "Garrett DO", "Bisanzio D", "Aiemjoy K", "Andrews JR", "LaBeaud AD", "Charles R"]
   citation-title: "Seroincidence Rate of Typhoidal Salmonella in Children, Kenya, 2017--2018"
@@ -733,9 +698,6 @@
   date: "2026-01"
   path: https://doi.org/10.1371/journal.pntd.0013242
   highlight: 0
-  abstract: "BACKGROUND: While typhoid conjugate vaccines (TCV) offer promise for reducing risk in endemic settings, their population-level impact remains unclear. In 2022, Nepal introduced TCV nationally on the heels of the COVID-19 pandemic, which disrupted healthcare services, surveillance, and potentially typhoid transmission dynamics, complicating vaccine impact evaluation. We investigated the impact of TCV introduction amid shifting typhoid burden during the pandemic. METHODS: We analyzed blood culture data from four Kathmandu Valley health facilities, comparing culture positivity for Salmonella Typhi across three periods: pre-pandemic (January 2018-March 2020); pandemic, pre-vaccine introduction (April 2020-March 2022); post-vaccine introduction (April 2022-April 2024). We used multivariable logistic regression to assess S. Typhi positivity, adjusting for month and site, stratified by TCV-eligible children and older, TCV-ineligible populations. RESULTS: Between January 2018 and April 2024, 62,236 blood cultures were performed. S. Typhi blood culture positivity decreased from 2.11% pre-pandemic to 0.59% during the pandemic (p < 0.001) and remained low at 0.69% after TCV introduction. Among TCV- eligible children (15 months to 15 years), odds of S. Typhi positivity during the pandemic were 47% lower than the pre-COVID period (aOR 0.53, 95% CI 0.29-0.90) and continued to decrease by 75% post-TCV introduction (aOR 0.25, 95% CI 0.11-0.55). In contrast, among vaccine-ineligible individuals (>/=16 years), odds of positivity during the pandemic were 77% lower than the pre-COVID period (aOR 0.23, 95% CI 0.16-0.31) but increased by 59% following TCV rollout (aOR 1.59, 95% CI 1.14-2.27). Sensitivity analyses restricted to pathogen-positive cultures yielded similar results. CONCLUSION: S. Typhi blood culture positivity declined sharply during the pandemic before TCV introduction. The subsequent rollout of TCV substantially reduced typhoid burden in vaccine-eligible children; however, rising cases among older, vaccine-ineligible populations following the relaxation of pandemic measures highlights the need for additional control measures such as improved water and sanitation infrastructure and broader age eligibility for typhoid vaccination."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/41564028/"
   pmid: "41564028"
   citation-authors: ["Tamrakar D", "Naga SR", "Jung E", "Shrestha B", "Bista Roka P", "Pokharel R", "Shahi SB", "Bajracharya AT", "Mahadup SK", "Katuwal N", "Doyle K", "Seidman JC", "Carter AS", "Luby SP", "Bogoch II", "Aiemjoy K", "Garrett DO", "Shrestha R", "Andrews JR"]
   citation-title: "Impact of the COVID-19 Pandemic and Typhoid Conjugate Vaccine Introduction on Typhoid Fever in Nepal"
@@ -775,9 +737,6 @@
   date: "2026-03"
   path: https://doi.org/10.1016/j.epidem.2025.100874
   highlight: 0
-  abstract: "Enteric fever, a systematic bacterial infection caused by Salmonella Typhi and Paratyphi, continues to impose a significant public health burden in low and middle-income countries, yet our understanding of the serum antibody dynamics following infection remains incomplete. Although previous work has characterized the longitudinal seroresponses following acute typhoid infection, gaps persist in deciphering how repeated exposures influence antibody decay and protection. In our longitudinal cohort study of blood culture-confirmed enteric fever cases enrolled in Bangladesh, Nepal, and Pakistan, we identified several instances of suspected re-infection defined by an initial decline followed by a subsequent rise in antibody levels. The presence of re-infection events interferes with the estimation of antibody decay dynamics and influences the interpretation of seroepidemiological data at the population level. To study the seroresponses to subsequent infections we employed a synthetic within-host model that accounts for elevated baseline antibody levels at time of infection. Compared to the first seroresponse, second or later responses appear to have similar decay rates. As peak levels depend on the time between infections, a new model-derived metric is proposed that does not depend on time since the most recent infection: the minimum baseline antibody level at infection resulting in a small jump (protective) seroconversion. After infection the time to reach the minimum baseline level increases about tenfold. Finally, we show how ignoring variation in subsequent seroresponses into seroincidence estimates leads to bias in population-level infection rates. These findings underscore the importance of accounting for re-infection in seroepidemiological studies and provide refined metrics for interpreting antibody responses, with critical implications for assessing disease burden and guiding public health strategies in endemic regions."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/41406675/"
   pmid: "41406675"
   citation-authors: ["Teunis PFM", "Seidman JC", "Tamrakar D", "Qamar FN", "Saha SK", "Garrett DO", "Andrews JR", "Charles RC", "Aiemjoy K"]
   citation-title: "Seroresponse to Repeated Infections with Salmonella Enterica Typhi and Paratyphi A"
@@ -934,9 +893,6 @@
   date: "2025-07"
   path: https://doi.org/10.1038/s41467-025-60581-z
   highlight: 0
-  abstract: "Trachoma is targeted for global elimination as a public health problem by 2030. Measurement of IgG antibodies in children is being considered for surveillance and programmatic decision-making. There are currently no programmatic guidelines based on serology, which represents a generalizable problem in seroepidemiology and disease elimination. Here, we collate Chlamydia trachomatis Pgp3 and CT694 IgG measurements from 48 serosurveys across Africa, Latin America, and the Pacific Islands (41,168 children ages 1-5 years) and propose a novel approach to estimate the probability that population C. trachomatis transmission is below or above levels requiring ongoing programmatic action. We determine that trachoma programs could halt control measures with >90% certainty when seroconversion rates (SCRs) are </=2.2 per 100 person-years. Conversely, SCRs >/=4.5 per 100 person-years correspond with >90% certainty that further control interventions are needed. More extreme SCR thresholds correspond with higher levels of confidence of elimination (lower SCR) or ongoing action needed (higher SCR). This study demonstrates a robust approach for using trachoma serosurveys to guide elimination program decisions."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/40593530/"
   pmid: "40593530"
   citation-authors: ["Kamau E", "Ante-Testard PA", "Gwyn S", "Blumberg S", "Abdalla Z", "Aiemjoy K", "Amza A", "Aragie S", "Arzika AM", "Awoussi MS", "Bailey RL", "Butcher R", "Callahan EK", "Chaima D", "Dawed AA", "Díaz MIS", "Domingo ABS", "Drakeley C", "Elshafie BE", "Emerson PM", "Fornace K", "Gass K", "Goodhew EB", "Hammou J", "Harding-Esch EM", "Hooper P", "Kadri B", "Kalua K", "Kanyi S", "Kasubi M", "Kello AB", "Ko R", "Lammie PJ", "Lescano AG", "Maliki R", "Masika MP", "Migchelsen SJ", "Nassirou B", "Nesemann JM", "Parameswaran N", "Pomat W", "Renneker KK", "Roberts C", "Rymil P", "Sata E", "Senyonjo L", "Seife F", "Sillah A", "Sokana O", "Srivathsan A", "Tadesse Z", "Taleo F", "Taylor EM", "Tekeraoi R", "Togbey K", "West SK", "Wickens K", "William T", "Wittberg DM", "Yeboah-Manu D", "Youbi M", "Zeru T", "Keenan JD", "Lietman TM", "Solomon AW", "Nash SD", "Martin DL", "Arnold BF"]
   citation-title: "Characterizing Trachoma Elimination using Serology"
@@ -990,9 +946,6 @@
   date: "2025-03"
   path: https://doi.org/10.1371/journal.pntd.0012373
   highlight: 0
-  abstract: "BACKGROUND: Blood culture-based surveillance for typhoid fever has limited sensitivity, and operational challenges are encountered in resource-limited settings. Environmental surveillance targeting Salmonella Typhi (S. Typhi) shed in wastewater (WW), coupled with cross- sectional serosurveys of S. Typhi-specific antibodies estimating exposure to infection, emerges as a promising alternative. METHODS: We assessed the feasibility and effectiveness of wastewater (WW) and sero- surveillance for S. Typhi in Vellore, India, from May 2022 to April 2023. Monthly samples were collected from 40 sites in open drainage channels and processed using standardized protocols. DNA was extracted and analyzed via quantitative PCR for S. Typhi genes (ttr, tviB, staG) and the fecal biomarker HF183. Clinical cases of enteric fever were recorded from four major hospitals, and a cross-sectional serosurvey measured hemolysin E (HlyE) IgG levels in children under 15 years of age to estimate seroincidence. RESULTS: 7.50% (39/520) of grab and 15.28% (79/517) Moore swabs were positive for all 3 S. Typhi genes. Moore swab positivity was significantly associated with HF183 (adjusted odds ratio (aOR): 3.08, 95% CI: 1.59-5.95) and upstream catchment population (aOR: 4.67, 1.97-11.04), and there was increased detection during monsoon season - membrane filtration (aOR: 2.99, 1.06-8.49), and Moore swab samples (aOR: 1.29, 0.60-2.79). Only 11 blood culture-confirmed typhoid cases were documented over the study period. Estimated seroincidence was 10.4/100 person-years (py) (95% CI: 9.61 - 11.5/100 py). The number of S. Typhi positive samples at a site was associated with the estimated sero- incidence in the site catchment population (incidence rate ratios: 1.14 (1.07-1.23) and 1.10 (1.02-1.20) for grab and Moore swabs respectively. CONCLUSIONS: These findings underscore the utility and effectiveness of alternate surveillance approaches to estimating the incidence of S. Typhi infection in resource-limited settings, offering valuable insights for public health interventions and disease monitoring strategies where conventional methods are challenging to implement."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/40029872/"
   pmid: "40029872"
   citation-authors: ["Abraham D", "Kathiresan L", "Sasikumar M", "Aiemjoy K", "Charles RC", "Kumar D", "Srinivasan R", "Troman C", "Gray E", "Uzzell CB", "John J", "Veeraraghavan B", "Grassly NC", "Mohan VR"]
   citation-title: "Wastewater Surveillance for Salmonella Typhi and Its Association with Seroincidence of Enteric Fever in Vellore, India"
@@ -1037,9 +990,6 @@
   date: "2024-08"
   path: https://doi.org/10.1371/journal.pntd.0012375
   highlight: 0
-  abstract: "BACKGROUND: Hepatitis-E virus (HEV), an etiologic agent of acute inflammatory liver disease, is a significant cause of morbidity and mortality in South Asia. HEV is considered endemic in Nepal; but data on population-level infection transmission is sparse. METHODS: We conducted a longitudinal serosurvey in central Nepal to assess HEV exposure. At each visit, capillary blood samples were collected and analyzed for the presence of anti-HEV IgG antibodies. The study took place between February 2019 and April 2021, with up to 4 visits per participant approximately 6 months apart. RESULTS: We collected 2513 samples from 923 participants aged 0-25 years, finding a seroprevalence of 4.8% and a seroincidence rate of 10.9 per 1000 person-years. Young adults and individuals consuming surface water faced the highest incidence of infection. Geospatial analysis identified potential HEV clusters, suggesting a need for targeted interventions. SIGNIFICANCE: Our findings demonstrate that HEV is endemic in Nepal and that the risk of infection increases with age."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/39102451/"
   pmid: "39102451"
   citation-authors: ["Katuwal N", "Thapa M", "Shrestha S", "Vaidya K", "Bogoch II", "Shrestha R", "Andrews JR", "Tamrakar D", "Aiemjoy K"]
   citation-title: "Hepatitis E Virus in the Kathmandu Valley: Insights from a Representative Longitudinal Serosurvey"
@@ -1092,9 +1042,6 @@
   date: "2024-08"
   path: https://doi.org/10.4269/ajtmh.23-0475
   highlight: 0
-  abstract: "Scrub typhus, a vector-borne bacterial infection, is an important but neglected disease globally. Accurately characterizing the burden is challenging because of nonspecific symptoms and limited diagnostics. Prior seroepidemiology studies have struggled to find consensus cutoffs that permit comparisons of estimates across contexts and time. In this study, we present a novel approach that does not require a cutoff and instead uses information about antibody kinetics after infection to estimate seroincidence. We use data from three cohorts of scrub typhus patients in Chiang Rai, Thailand, and Vellore, India, to characterize antibody kinetics after infection and two population serosurveys in the Kathmandu Valley, Nepal, and Tamil Nadu, India, to estimate seroincidence. The samples were tested for IgM and IgG responses to Orientia tsutsugamushi-derived recombinant 56-kDa antigen using commercial enzyme-linked immunosorbent assay kits. We used Bayesian hierarchical models to characterize antibody responses after scrub typhus infection and used the joint distributions of the peak antibody titers and decay rates to estimate population-level incidence rates in the cross-sectional serosurveys. Median responses persisted above an optical density (OD) of 1.8 for 23.6 months for IgG and an OD of 1 for 4.5 months for IgM. Among 18- to 29-year-olds, the seroincidence was 10 per 1,000 person-years (95% CI, 5-19) in Tamil Nadu, India, and 14 per 1,000 person-years (95% CI: 10-20) in the Kathmandu Valley, Nepal. When seroincidence was calculated with antibody decay ignored, the disease burden was underestimated by more than 50%. The approach can be deployed prospectively, coupled with existing serosurveys, or leverage banked samples to efficiently generate scrub typhus seroincidence estimates."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/38861980/"
   pmid: "38861980"
   citation-authors: ["Aiemjoy K", "Katuwal N", "Vaidya K", "Shrestha S", "Thapa M", "Teunis P", "Bogoch II", "Trowbridge P", "Blacksell SD", "Paris DH", "Wangrangsimakul T", "Varghese GM", "Maude RJ", "Tamrakar D", "Andrews JR"]
   citation-title: "Estimating the Seroincidence of Scrub Typhus using Antibody Dynamics after Infection"
@@ -1134,9 +1081,6 @@
   date: "2023-11"
   path: https://doi.org/10.1093/jtm/taad143
   highlight: 0
-  abstract: "Diagnosing scrub typhus in travellers is challenging due to symptom similarities with other travel-related illnesses and limited early diagnostic tools.…"
-  abstract-source: "https://doi.org/10.1093/jtm/taad143"
-  abstract-kind: "preview"
   citation-authors: ["Looareesuwan P", "Aiemjoy K", "Charoensakulchai S", "Thaipadungpanit J", "Wongsantichon J", "Tanganuchitcharnchai A", "Rungrojn A", "Blacksell SD", "Matsee W"]
   citation-title: "Diagnostic Challenges and Antibody Kinetics in a Paediatric Traveller with Scrub Typhus"
   citation-title-parts: [{"text": "Diagnostic Challenges and Antibody Kinetics in a Paediatric Traveller with Scrub Typhus", "italic": false}]
@@ -1168,9 +1112,6 @@
   date: "2023-09"
   path: https://doi.org/10.1002/sim.9906
   highlight: 0
-  abstract: "This study presents a novel approach for inferring the incidence of infections by employing a quantitative model of the serum antibody response. Current methodologies often overlook the cumulative effect of an individual's infection history, making it challenging to obtain a marginal distribution for antibody concentrations. Our proposed approach leverages approximate Bayesian computation to simulate cross-sectional antibody responses and compare these to observed data, factoring in the impact of repeated infections. We then assess the empirical distribution functions of the simulated and observed antibody data utilizing Kolmogorov deviance, thereby incorporating a goodness-of-fit check. This new method not only matches the computational efficiency of preceding likelihood-based analyses but also facilitates the joint estimation of antibody noise parameters. The results affirm that the predictions generated by our within-host model closely align with the observed distributions from cross-sectional samples of a well-characterized population. Our findings mirror those of likelihood-based methodologies in scenarios of low infection pressure, such as the transmission of pertussis in Europe. However, our simulations reveal that in settings of higher infection pressure, likelihood-based approaches tend to underestimate the force of infection. Thus, our novel methodology presents significant advancements in estimating infection incidence, thereby enhancing our understanding of disease dynamics in the field of epidemiology."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/37753713/"
   pmid: "37753713"
   citation-authors: ["Teunis PFM", "Wang Y", "Aiemjoy K", "Kretzschmar M", "Aerts M"]
   citation-title: "Estimating Seroconversion Rates Accounting for Repeated Infections by Approximate Bayesian Computation"
@@ -1202,9 +1143,6 @@
   date: "2023-05"
   path: https://doi.org/10.1093/ofid/ofad021
   highlight: 0
-  abstract: "Safe and effective typhoid conjugate vaccines (TCVs) are available, but many countries lack the high-resolution data needed to prioritize TCV introduction to the highest-risk communities. Here we discuss seroepidemiology-an approach using antibody response data to characterize infection burden-as a potential tool to fill this data gap. Serologic tests for typhoid have existed for over a hundred years, but only recently were antigens identified that were sensitive and specific enough to use as epidemiologic markers. These antigens, coupled with new methodological developments, permit estimating seroincidence-the rate at which new infections occur in a population-from cross-sectional serosurveys. These new tools open up many possible applications for enteric fever seroepidemiology, including generating high-resolution surveillance data, monitoring vaccine impact, and integrating with other serosurveillance initiatives. Challenges remain, including distinguishing Salmonella Typhi from Salmonella Paratyphi infections and accounting for reinfections. Enteric fever seroepidemiology can be conducted at a fraction of the cost, time, and sample size of surveillance blood culture studies and may enable more efficient and scalable surveillance for this important infectious disease."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/37274530/"
   pmid: "37274530"
   citation-authors: ["Aiemjoy K", "Seidman JC", "Charles RC", "Andrews JR"]
   citation-title: "Seroepidemiology for Enteric Fever: Emerging Approaches and Opportunities"
@@ -1279,9 +1217,6 @@
   date: "2023-06"
   path: https://doi.org/10.1038/s41467-023-38940-5
   highlight: 0
-  abstract: "Trachoma, caused by ocular Chlamydia trachomatis infection, is targeted for global elimination as a public health problem by 2030. To provide evidence for use of antibodies to monitor C. trachomatis transmission, we collated IgG responses to Pgp3 antigen, PCR positivity, and clinical observations from 19,811 children aged 1-9 years in 14 populations. We demonstrate that age-seroprevalence curves consistently shift along a gradient of transmission intensity: rising steeply in populations with high levels of infection and active trachoma and becoming flat in populations near elimination. Seroprevalence (range: 0-54%) and seroconversion rates (range: 0-15 per 100 person-years) correlate with PCR prevalence (r: 0.87, 95% CI: 0.57, 0.97). A seroprevalence threshold of 13.5% (seroconversion rate 2.75 per 100 person-years) identifies clusters with any PCR-identified infection at high sensitivity ( >90%) and moderate specificity (69-75%). Antibody responses in young children provide a robust, generalizable approach to monitor population progress toward and beyond trachoma elimination."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/37277341/"
   pmid: "37277341"
   citation-authors: ["Tedijanto C", "Solomon AW", "Martin DL", "Nash SD", "Keenan JD", "Lietman TM", "Lammie PJ", "Aiemjoy K", "Amza A", "Aragie S", "Arzika AM", "Callahan EK", "Carolan S", "Dawed AA", "Goodhew EB", "Gwyn S", "Hammou J", "Kadri B", "Kalua K", "Maliki R", "Nassirou B", "Seife F", "Tadesse Z", "West SK", "Wittberg DM", "Zeru Tadege T", "Arnold BF"]
   citation-title: "Monitoring Transmission Intensity of Trachoma with Serology"
@@ -1328,9 +1263,6 @@
   date: "2022-11"
   path: https://doi.org/10.3201/eid2811.220239
   highlight: 0
-  abstract: "We applied a new serosurveillance tool to estimate typhoidal Salmonella burden using samples collected during 2020 from a population in Juba, South Sudan. By using dried blood spot testing, we found an enteric fever seroincidence rate of 30/100 person-years and cumulative incidence of 74% over a 4-year period."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/36286224/"
   pmid: "36286224"
   citation-authors: ["Aiemjoy K", "Rumunu J", "Hassen JJ", "Wiens KE", "Garrett D", "Kamenskaya P", "Harris JB", "Azman AS", "Teunis P", "Seidman JC", "Wamala JF", "Andrews JR", "Charles RC"]
   citation-title: "Seroincidence of Enteric Fever, Juba, South Sudan"
@@ -1444,9 +1376,6 @@
   date: "2022-07"
   path: https://doi.org/10.1016/s2214-109x(22)00119-x
   highlight: 0
-  abstract: "BACKGROUND: Precise enteric fever disease burden data are needed to inform prevention and control measures, including the use of newly available typhoid vaccines. We established the Surveillance for Enteric Fever in Asia Project (SEAP) to inform these strategies. METHODS: From September, 2016, to September, 2019, we conducted prospective clinical surveillance for Salmonella enterica serotype Typhi (S Typhi) and Paratyphi (S Paratyphi) A, B, and C at health facilities in predetermined catchment areas in Dhaka, Bangladesh; Kathmandu and Kavrepalanchok, Nepal; and Karachi, Pakistan. Patients eligible for inclusion were outpatients with 3 or more consecutive days of fever in the last 7 days; inpatients with suspected or confirmed enteric fever; patients with blood culture-confirmed enteric fever from the hospital laboratories not captured by inpatient or outpatient enrolment and cases from the laboratory network; and patients with non-traumatic ileal perforation under surgical care. We used a hybrid surveillance model, pairing facility-based blood culture surveillance with community surveys of health-care use. Blood cultures were performed for enrolled patients. We calculated overall and age-specific typhoid and paratyphoid incidence estimates for each study site. Adjusted estimates accounted for the sensitivity of blood culture, the proportion of eligible individuals who consented and provided blood, the probability of care-seeking at a study facility, and the influence of wealth and education on care-seeking. We additionally calculated incidence of hospitalisation due to typhoid and paratyphoid. FINDINGS: A total of 34 747 patients were enrolled across 23 facilitates (six tertiary hospitals, surgical wards of two additional hospitals, and 15 laboratory network sites) during the study period. Of the 34 303 blood cultures performed on enrolled patients, 8705 (26%) were positive for typhoidal Salmonella. Adjusted incidence rates of enteric fever considered patients in the six tertiary hospitals. Adjusted incidence of S Typhi, expressed per 100 000 person-years, was 913 (95% CI 765-1095) in Dhaka. In Nepal, the adjusted typhoid incidence rates were 330 (230-480) in Kathmandu and 268 (202-362) in Kavrepalanchok. In Pakistan, the adjusted incidence rates per hospital site were 176 (144-216) and 103 (85-126). The adjusted incidence rates of paratyphoid (of which all included cases were due to S Paratyphi A) were 128 (107-154) in Bangladesh, 46 (34-62) and 81 (56-118) in the Nepal sites, and 23 (19-29) and 1 (1-1) in the Pakistan sites. Adjusted incidence of hospitalisation was high across sites, and overall, 2804 (32%) of 8705 patients with blood culture-confirmed enteric fever were hospitalised. INTERPRETATION: Across diverse communities in three south Asian countries, adjusted incidence exceeded the threshold for \"high burden\" of enteric fever (100 per 100 000 person-years). Incidence was highest among children, although age patterns differed across sites. The substantial disease burden identified highlights the need for control measures, including improvements to water and sanitation infrastructure and the implementation of typhoid vaccines. FUNDING: Bill & Melinda Gates Foundation."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/35714648/"
   pmid: "35714648"
   citation-authors: ["Garrett DO", "Longley AT", "Aiemjoy K", "Yousafzai MT", "Hemlock C", "Yu AT", "Vaidya K", "Tamrakar D", "Saha S", "Bogoch II", "Date K", "Saha S", "Islam MS", "Sayeed KMI", "Bern C", "Shakoor S", "Dehraj IF", "Mehmood J", "Sajib MSI", "Islam M", "Thobani RS", "Hotwani A", "Rahman N", "Irfan S", "Naga SR", "Memon AM", "Pradhan S", "Iqbal K", "Shrestha R", "Rahman H", "Hasan MM", "Qazi SH", "Kazi AM", "Saddal NS", "Jamal R", "Hunzai MJ", "Hossain T", "Marks F", "Carter AS", "Seidman JC", "Qamar FN", "Saha SK", "Andrews JR", "Luby SP"]
   citation-title: "Incidence of Typhoid and Paratyphoid Fever in Bangladesh, Nepal, and Pakistan: Results of the Surveillance for Enteric Fever in Asia Project"
@@ -1565,9 +1494,6 @@
   date: "2022-08"
   path: https://doi.org/10.1016/s2666-5247(22)00114-8
   highlight: 0
-  abstract: "BACKGROUND: The incidence of enteric fever, an invasive bacterial infection caused by typhoidal Salmonellae (Salmonella enterica serovars Typhi and Paratyphi), is largely unknown in regions without blood culture surveillance. The aim of this study was to evaluate whether new diagnostic serological markers for typhoidal Salmonella can reliably estimate population-level incidence. METHODS: We collected longitudinal blood samples from patients with blood culture-confirmed enteric fever enrolled from surveillance studies in Bangladesh, Nepal, Pakistan, and Ghana between 2016 and 2021 and conducted cross-sectional serosurveys in the catchment areas of each surveillance site. We used ELISAs to measure quantitative IgA and IgG antibody responses to hemolysin E and S Typhi lipopolysaccharide. We used Bayesian hierarchical models to fit two-phase power-function decay models to the longitudinal antibody responses among enteric fever cases and used the joint distributions of the peak antibody titres and decay rate to estimate population-level incidence rates from cross-sectional serosurveys. FINDINGS: The longitudinal antibody kinetics for all antigen-isotypes were similar across countries and did not vary by clinical severity. The seroincidence of typhoidal Salmonella infection among children younger than 5 years ranged between 58.5 per 100 person- years (95% CI 42.1-81.4) in Dhaka, Bangladesh, to 6.6 per 100 person- years (4.3-9.9) in Kavrepalanchok, Nepal, and followed the same rank order as clinical incidence estimates. INTERPRETATION: The approach described here has the potential to expand the geographical scope of typhoidal Salmonella surveillance and generate incidence estimates that are comparable across geographical regions and time. FUNDING: Bill & Melinda Gates Foundation. TRANSLATIONS: For the Nepali, Bengali and Urdu translations of the abstract see Supplementary Materials section."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/35750069/"
   pmid: "35750069"
   citation-authors: ["Aiemjoy K", "Seidman JC", "Saha S", "Munira SJ", "Islam Sajib MS", "Sium SMA", "Sarkar A", "Alam N", "Zahan FN", "Kabir MS", "Tamrakar D", "Vaidya K", "Shrestha R", "Shakya J", "Katuwal N", "Shrestha S", "Yousafzai MT", "Iqbal J", "Dehraj IF", "Ladak Y", "Maria N", "Adnan M", "Pervaiz S", "Carter AS", "Longley AT", "Fraser C", "Ryan ET", "Nodoushani A", "Fasano A", "Leonard MM", "Kenyon V", "Bogoch II", "Jeon HJ", "Haselbeck A", "Park SE", "Zellweger RM", "Marks F", "Owusu-Dabo E", "Adu-Sarkodie Y", "Owusu M", "Teunis P", "Luby SP", "Garrett DO", "Qamar FN", "Saha SK", "Charles RC", "Andrews JR"]
   citation-title: "Estimating Typhoid Incidence from Community-Based Serosurveys: A Multicohort Study"
@@ -1597,9 +1523,6 @@
   date: "2021-05"
   path: https://doi.org/10.1111/biom.13472
   highlight: 0
-  abstract: "A method for generalized linear regression with interval-censored covariates is described, extending previous approaches. A scenario is considered in which…"
-  abstract-source: "https://doi.org/10.1111/biom.13472"
-  abstract-kind: "preview"
   pmid: "33866544"
   citation-authors: ["Morrison D", "Laeyendecker O", "Brookmeyer R"]
   citation-title: "Regression with Interval‐censored Covariates: Application to Cross‐sectional Incidence Estimation"
@@ -1644,9 +1567,6 @@
   date: "2020-09"
   path: https://doi.org/10.1371/journal.pntd.0008647
   highlight: 0
-  abstract: "The transmission of trachoma, caused by repeat infections with Chlamydia trachomatis, and many enteropathogens are linked to water quantity. We hypothesized that children living further from a water source would have higher exposure to C. trachomatis and enteric pathogens as determined by antibody responses. We used a multiplex bead assay to measure IgG antibody responses to C. trachomatis, Giardia intestinalis, Cryptosporidium parvum, Entamoeba histolytica, Salmonella enterica, Campylobacter jejuni, enterotoxigenic Escherichia coli (ETEC) and Vibrio cholerae in eluted dried blood spots collected from 2267 children ages 0-9 years in 40 communities in rural Ethiopia in 2016. Linear distance from the child's house to the nearest water source was calculated. We derived seroprevalence cutoffs using external negative control populations, if available, or by fitting finite mixture models. We used targeted maximum likelihood estimation to estimate differences in seroprevalence according to distance to the nearest water source. Seroprevalence among 1-9-year-olds was 43% for C. trachomatis, 28% for S. enterica, 70% for E. histolytica, 54% for G. intestinalis, 96% for C. jejuni, 76% for ETEC and 94% for C. parvum. Seroprevalence increased with age for all pathogens. Median distance to the nearest water source was 473 meters (IQR 268, 719). Children living furthest from a water source had a 12% (95% CI: 2.6, 21.6) higher seroprevalence of S. enterica and a 12.7% (95% CI: 2.9, 22.6) higher seroprevalence of G. intestinalis compared to children living nearest. Seroprevalence for C. trachomatis and enteropathogens was high, with marked increases for most enteropathogens in the first two years of life. Children living further from a water source had higher seroprevalence of S. enterica and G. intestinalis indicating that improving access to water in the Ethiopia's Amhara region may reduce exposure to these enteropathogens in young children."
-  abstract-kind: "full"
-  abstract-source: "https://pubmed.ncbi.nlm.nih.gov/32877398/"
   pmid: "32877398"
   citation-authors: ["Aiemjoy K", "Aragie S", "Wittberg DM", "Tadesse Z", "Callahan EK", "Gwyn S", "Martin D", "Keenan JD", "Arnold BF"]
   citation-title: "Seroprevalence of Antibodies Against Chlamydia Trachomatis and Enteropathogens and Distance to the Nearest Water Source among Young Children in the Amhara Region of Ethiopia"
@@ -1675,9 +1595,6 @@
   date: "2019-05"
   path: https://doi.org/10.1002/sim.8196
   highlight: 0
-  abstract: "The cross-sectional approach to HIV incidence estimation overcomes some of the challenges with longitudinal cohort studies and has been successfully…"
-  abstract-source: "https://doi.org/10.1002/sim.8196"
-  abstract-kind: "preview"
   pmid: "31115081"
   citation-authors: ["Morrison D", "Laeyendecker O", "Brookmeyer R"]
   citation-title: "Cross‐sectional HIV Incidence Estimation in an Evolving Epidemic"
@@ -1707,9 +1624,6 @@
   date: "2018-07"
   path: https://doi.org/10.1515/scid-2017-0003
   highlight: 0
-  abstract: "Considerable progress has been made in the development of approaches for HIV incidence estimation based on a cross-sectional survey for…"
-  abstract-source: "https://doi.org/10.1515/scid-2017-0003"
-  abstract-kind: "preview"
   pmid: "30701015"
   citation-authors: ["Morrison D", "Laeyendecker O", "Konikoff J", "Brookmeyer R"]
   citation-title: "Cross-Sectional HIV Incidence Estimation with Missing Biomarkers"

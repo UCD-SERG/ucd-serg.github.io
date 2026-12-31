@@ -11,6 +11,21 @@ preprint <- paste0(
 )
 accepted <- mark_in_press(preprint, "BMC Infectious Diseases")
 
+# Existing journal metadata, including an override, must be replaced once.
+for (journal_value in c("{medRxiv}", '"medRxiv"', "medRxiv")) {
+  existing <- sub(
+    "publisher=", paste0("journal=", journal_value, ", publisher="),
+    preprint, fixed = TRUE
+  )
+  overridden <- set_publication_journal(existing, "Preprint Server")
+  result <- mark_in_press(overridden, "BMC Infectious Diseases")
+  stopifnot(
+    lengths(regmatches(result, gregexpr("journal\\s*=", result))) == 1L,
+    grepl("journal={BMC Infectious Diseases}", result, fixed = TRUE),
+    !grepl("Preprint Server|medRxiv", result)
+  )
+}
+
 # A refresh must retain the preprint link without claiming it was published
 # on the preprint's date or by the preprint server.
 stopifnot(

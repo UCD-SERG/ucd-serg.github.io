@@ -21,12 +21,26 @@ jobs:
         with:
           use-public-rspm: true
 
-      - name: Install lintr
-        run: install.packages("lintr")
-        shell: Rscript {0}
+      - name: Install R dependencies
+        uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            deps::.
+            any::lintr
+          dependencies: 'NA'
+          install-pandoc: true
+          install-quarto: false
 
       - name: Lint root directory
         run: lintr::lint_dir()
         shell: Rscript {0}
         env:
           LINTR_ERROR_ON_LINT: true
+
+      - name: Test publication helpers
+        run: |
+          set -euo pipefail
+          for test_file in tests/test-*.R; do
+            Rscript "$test_file"
+          done
+        shell: bash

@@ -13,7 +13,7 @@ categories <- ifelse(is_preprint, "preprint", "")
 
 # Accepted papers retain their preprint links until a journal DOI is available.
 in_press <- read.csv("papers/in-press.csv")
-doi_ids <- sub("^https?://(dx\\.)?doi.org/", "", trimws(dois))
+doi_ids <- normalize_publication_doi(dois)
 in_press_index <- match(tolower(doi_ids), tolower(in_press$DOI))
 categories[!is.na(in_press_index)] <- "in-press"
 
@@ -38,11 +38,15 @@ for (i in which(!is.na(in_press_index))) {
   )
 }
 
-# Reuse saved abstracts and look up new ones by DOI using Europe PMC/Crossref.
-abstracts <- update_publication_abstracts(dois)
+# Optional PubMed identifiers preserve links without another metadata service.
+pmids <- if ("PMID" %in% names(dois_df)) {
+  setNames(as.character(dois_df$PMID), doi_ids)
+} else {
+  character()
+}
 
 bibtex_entries |>
   cat(file = "publications.bib")
 
 bibtex_entries |> create_pub_listing(categories = categories,
-                                     abstracts = abstracts)
+                                     pmids = pmids)

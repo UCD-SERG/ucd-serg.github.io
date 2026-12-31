@@ -33,7 +33,7 @@ listing:
     </div>
   </div>
   <figure class="home-hero-photo">
-    <a class="home-photo-link" href="figures/CaT-serocalculator workshop 2026.jpg" data-photo data-caption="Our recent serocalculator workshop, held alongside the Coalition Against Typhoid meeting in Phnom Penh, Cambodia, in 2026, welcomed participants from 17 countries." aria-label="Enlarge the Phnom Penh workshop photo">
+    <a class="home-photo-link" href="figures/serocalculator-phnom-penh-2026.jpg" data-photo data-caption="Our recent serocalculator workshop, held alongside the Coalition Against Typhoid meeting in Phnom Penh, Cambodia, in 2026, welcomed participants from 17 countries." aria-label="Enlarge the Phnom Penh workshop photo">
       <img src="figures/serocalculator-phnom-penh-2026.jpg" alt="Participants from 17 countries at the serocalculator workshop in Phnom Penh, Cambodia" width="1800" height="1114" fetchpriority="high" decoding="async">
     </a>
     <figcaption>Our recent serocalculator workshop, held alongside the Coalition Against Typhoid meeting in Phnom Penh, Cambodia, in 2026, welcomed participants from 17 countries.</figcaption>
