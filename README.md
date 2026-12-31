@@ -47,7 +47,12 @@ Change `visible-count` in the homepage listing to adjust the number shown.
 Use a smaller `image` for the grid and an optional `full-image` for enlargement.
 The current gallery uses the existing smaller images for enlargement too,
 avoiding downloads of the large original photographs. Original photos and PDFs
-remain unchanged in the repository; they are source material, not gallery links.
+are preserved locally under `.original-media/`, using their original directory
+structure and filenames. This archive is ignored by Git and excluded from R
+package builds; it is not included in new clones or the website. Its local
+`manifest.json` records file sizes and checksums. Keep a separate backup of these
+originals, and add only website-sized images to Git. Moving originals out of the
+tracked files does not remove their existing Git history.
 New web images should use descriptive filenames with hyphens instead of spaces.
 
 Typography, colors, and spacing are shared across the site in `styles.css`.
