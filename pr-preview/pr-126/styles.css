@@ -83,7 +83,15 @@ a:focus-visible, summary:focus-visible, button:focus-visible {
 /* Navigation and table of contents. */
 .navbar { line-height: 1.5; }
 .navbar-brand { font-weight: 600; }
-.navbar .navbar-nav .nav-link.active { color: var(--site-accent); }
+.navbar .navbar-brand:hover,
+.navbar .navbar-brand:focus,
+.navbar .navbar-brand:active,
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus,
+.navbar .navbar-nav .nav-link:active,
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link.show,
+.navbar .navbar-nav .nav-link[aria-current="page"] { color: var(--site-accent); }
 #TOC { font-size: 0.85rem; line-height: 1.5; }
 #TOC a { color: var(--site-muted); }
 #TOC a.active { color: var(--site-accent); border-left-color: var(--site-accent); }
