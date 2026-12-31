@@ -13,7 +13,6 @@ listing:
     - people/kwlai/bio-kwlai.qmd
     - people/sschild/bio-sschild.qmd
     - people/skang/bio-skang.qmd
-    - people/ksjlee/bio-ksjlee.qmd
     - people/kvaidya/kvaidya.qmd
     - people/yxewang/bio-yxewang.qmd
 - id: PIs
@@ -35,6 +34,15 @@ listing:
   image-height: 250px
   contents:
     - people/ekamau/bio-ekamau.qmd
+- id: alumni
+  sort: "lastname asc"
+  type: grid
+  template: _ejs/people-box.ejs
+  grid-item-align: center
+  grid-columns: 4
+  image-height: 250px
+  contents:
+    - people/ksjlee/bio-ksjlee.qmd
 ---
 
 ## Principal investigators
@@ -50,4 +58,9 @@ listing:
 ## Postdocs
 
 :::{#postdocs}
+:::
+
+## Alumni
+
+:::{#alumni}
 :::

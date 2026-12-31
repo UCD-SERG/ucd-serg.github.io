@@ -1,0 +1,44 @@
+```{=html}
+<%
+  const categories = (item) => Array.isArray(item.categories) ? item.categories : [];
+  const inPress = (item) => item.status === 'in press' || categories(item).includes('in-press');
+  const preprint = (item) => !inPress(item) && categories(item).includes('preprint');
+  const ordered = items.slice().sort((a, b) => {
+    if (inPress(a) !== inPress(b)) return inPress(a) ? -1 : 1;
+    return String(b.issued || '').localeCompare(String(a.issued || ''));
+  });
+  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+%>
+<div class="publication-list">
+<% for (const item of ordered) {
+  const date = /^(\d{4})(?:-(\d{2}))?/.exec(String(item.issued || ''));
+  const dateLabel = date ? (date[2] ? months[Number(date[2]) - 1] + ' ' : '') + date[1] : '';
+  const doi = String(item.doi || '');
+  const title = item['citation-title'] || item.title;
+  const titleField = item['citation-title-parts'];
+  const titleParts = Array.isArray(titleField) ? titleField : [{text: title, italic: false}];
+  const href = doi ? 'https://doi.org/' + doi : item.path;
+  const authorField = item['citation-authors'];
+  const authors = Array.isArray(authorField) ? authorField : authorField ? [authorField] : [];
+  const journal = item['container-title'] || item.publisher || '';
+  const citation = (item.volume ? String(item.volume) : '') + (item.issue ? '(' + item.issue + ')' : '') + (item.page ? (item.volume || item.issue ? ': ' : '') + item.page : '');
+%>
+  <article class="publication-entry" id="paper-<%= doi.replace(/[^a-zA-Z0-9]+/g, '-') %>" data-doi="<%= doi %>">
+    <div class="publication-entry-top">
+      <% if (inPress(item)) { %><span class="home-status home-status-in-press">In press</span><% } %>
+      <% if (preprint(item)) { %><span class="home-status home-status-preprint">Preprint</span><% } %>
+      <% if (dateLabel) { %><span class="publication-date"><%= dateLabel %></span><% } %>
+    </div>
+    <h2><a href="<%= href %>"><% for (const part of titleParts) { %><% if (part.italic) { %><i><%= part.text %></i><% } else { %><%= part.text %><% } %><% } %></a></h2>
+    <% if (authors.length) { %>
+    <p class="publication-authors"><%= authors.join(', ') %></p>
+    <% } %>
+    <p class="publication-journal"><em><%= journal %></em><%= journal && citation ? ' · ' : '' %><%= citation %></p>
+    <div class="publication-links">
+      <a href="<%= href %>"><%= inPress(item) || preprint(item) ? 'Read preprint' : 'Read article' %><span class="visually-hidden">: <%= title %></span></a>
+      <% if (item.pmid) { %><a href="https://pubmed.ncbi.nlm.nih.gov/<%= item.pmid %>/">PubMed</a><% } %>
+    </div>
+  </article>
+<% } %>
+</div>
+```

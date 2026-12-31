@@ -7,26 +7,21 @@ We are always seeking motivated individuals to join our research group. Below ar
 
 ## Undergraduate Students
 
-We welcome undergraduate students interested in gaining research experience in seroepidemiology and infectious disease modeling. Undergraduate researchers in our group work on data analysis, literature reviews, and contribute to ongoing research projects.
+We are piloting a research mentorship program that brings together UC Davis undergraduate and master's students from different disciplines to work in small groups on specific research questions in seroepidemiology and infectious diseases. Each group will begin by reviewing the scientific literature, with opportunities to contribute to study design, data analysis, scientific writing, and research presentations as projects develop.
 
-**Note:** All undergraduate research opportunities are unfunded volunteer positions, though students may earn academic credit through departmental research units.
+The program will involve guided readings, independent study, student-led group meetings, and regular mentorship from our research team. Students are expected to engage with recommended readings and training resources, participate in regular group meetings, and take an active role in advancing their projects.
 
-### Recommended Skills
+**Commitment:** Approximately 5–8 hours per week for at least three academic quarters.
 
-- **Programming**: Experience with R or Python. 
-- **Coursework**: Coursework in statistics, biostatistics, and epidemiology is helpful.
-- **Biology/Public Health**: Interest in infectious diseases, immunology, or public health.
-- **Data Analysis**: Experience working with and analyzing data.
-- **Communication**: Strong written and verbal communication skills.
+**No prior research or programming experience is required.** We welcome students from a range of academic backgrounds who are curious, motivated, and eager to learn.
+
+**Note:** These are unfunded volunteer research opportunities, though students may earn academic credit through departmental research units.
 
 ### How to Apply
 
-If you are interested in joining our group as an undergraduate researcher, please send an email to [ucdserg@ucdavis.edu](mailto:ucdserg@ucdavis.edu) with:
+We recruit students in cohorts once or twice a year, depending on project availability and mentorship capacity. Students begin their research experience together and develop their skills alongside their peers.
 
-- A brief statement of interest (1 paragraph)
-- Your CV or resume
-- Unofficial transcript
-- Any relevant coursework or experience
+If you are interested in joining, please complete the [UCD SERG Student Application](https://forms.cloud.microsoft/r/ext7mT3BRS). Please allow 10–15 minutes to apply. We will review applications during our next recruitment cycle and contact prospective students whose interests and availability align with upcoming projects.
 
 
 ---

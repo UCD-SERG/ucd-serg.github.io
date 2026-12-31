@@ -1,4 +1,90 @@
 - author:
+  - family: Polonsky
+    given: Jonathan
+  - family: Grout
+    given: Lise
+  - family: Maiga
+    given: Mahamadou
+  - family: Gacheru
+    given: Benard
+  - family: Alcoba
+    given: Gabriel
+  - family: Nkemenang
+    given: Patrick
+  - family: Lunguya
+    given: Octavie
+  - family: Azman
+    given: Andrew S.
+  - family: Gakima
+    given: Primitive
+  - family: Incerti
+    given: Andrea
+  - family: Gignoux
+    given: Etienne
+  - family: Aiemjoy
+    given: Kristen
+  - family: Seidman
+    given: Jessica C.
+  - family: Ciglenecki
+    given: Iza
+  - family: Charles
+    given: Richelle C.
+  container-title: medRxiv
+  doi: 10.64898/2026.11.25.26368987
+  id: Polonsky_2026
+  issued: "2026-11-27"
+  note: Preprint
+  title: "Seroincidence of typhoidal Salmonella infection in eastern Democratic Republic of the Congo: a population-based cross-sectional serosurvey"
+  title-short: "Seroincidence of typhoidal Salmonella infection in eastern Democratic Republic of the Congo"
+  type: article-journal
+  url: "https://doi.org/10.64898/2026.11.25.26368987"
+  journal-title: '*medRxiv*'
+  date: "2026-11-27"
+  path: https://doi.org/10.64898/2026.11.25.26368987
+  highlight: 0
+  categories: [preprint]
+  citation-authors: ["Polonsky J", "Grout L", "Maiga M", "Gacheru B", "Alcoba G", "Nkemenang P", "Lunguya O", "Azman AS", "Gakima P", "Incerti A", "Gignoux E", "Aiemjoy K", "Seidman JC", "Ciglenecki I", "Charles RC"]
+  citation-title: "Seroincidence of Typhoidal Salmonella Infection in Eastern Democratic Republic of the Congo: a Population-Based Cross-Sectional Serosurvey"
+  citation-title-parts: [{"text": "Seroincidence of Typhoidal Salmonella Infection in Eastern Democratic Republic of the Congo: a Population-Based Cross-Sectional Serosurvey", "italic": false}]
+- author:
+  - family: Naga
+    given: Shiva Ram
+  - family: Shahi
+    given: Sabin Bikram
+  - family: Gosain
+    given: Sarita
+  - family: Maharjan
+    given: Mamata
+  - family: Katuwal
+    given: Nishan
+  - family: Morrison
+    given: Ezra
+  - family: Andrews
+    given: Jason
+  - family: Shrestha
+    given: Rajeev
+  - family: Tamrakar
+    given: Dipesh
+  - family: Aiemjoy
+    given: Kristen
+  container-title: medRxiv
+  doi: 10.64898/2026.08.28.26361601
+  id: Naga_2026
+  issued: "2026-08-31"
+  note: Preprint
+  pmid: 42922764
+  title: "Characterizing the Burden of Scrub Typhus in Nepalese Children using Representative School-Based Cross-Sectional Serosurveys"
+  type: article-journal
+  url: "https://doi.org/10.64898/2026.08.28.26361601"
+  journal-title: '*medRxiv*'
+  date: "2026-08-31"
+  path: https://doi.org/10.64898/2026.08.28.26361601
+  highlight: 0
+  categories: [preprint]
+  citation-authors: ["Naga SR", "Shahi SB", "Gosain S", "Maharjan M", "Katuwal N", "Morrison E", "Andrews J", "Shrestha R", "Tamrakar D", "Aiemjoy K"]
+  citation-title: "Characterizing the Burden of Scrub Typhus in Nepalese Children using Representative School-Based Cross-Sectional Serosurveys"
+  citation-title-parts: [{"text": "Characterizing the Burden of Scrub Typhus in Nepalese Children using Representative School-Based Cross-Sectional Serosurveys", "italic": false}]
+- author:
   - family: Laurens
     given: Matthew
   - family: Ackah
@@ -71,6 +157,9 @@
   path: https://doi.org/10.12688/verixiv.3487.2
   highlight: 1
   categories: [preprint]
+  citation-authors: ["Laurens M", "Ackah E", "Agyapong F", "Aiemjoy K", "Awab GR", "Bogoch I", "Breiman R", "Cardona R", "Charles R", "Crump J", "Garrett D", "Gordon M", "Hegde S", "Jambo K", "Kelly S", "Khanam F", "Lin X", "Mandolo J", "Meiring J", "Mugisha E", "Neuzil K", "Patel P", "Pitzer V", "Platts-Mills J", "Pollard A", "Qadri F", "Seidman J", "Walker J", "Wang TY", "Vannice K"]
+  citation-title: "Typhoid Seroepidemiology for TCV Decision‑making Meeting Report of the 18 July 2025 Expert Consultation"
+  citation-title-parts: [{"text": "Typhoid Seroepidemiology for TCV Decision‑making Meeting Report of the 18 July 2025 Expert Consultation", "italic": false}]
 - author:
   - family: Lee
     given: Kwan Ho
@@ -112,6 +201,11 @@
   path: https://doi.org/10.64898/2026.08.03.26359548
   highlight: 1
   categories: [preprint]
+  citation-authors: ["Lee KH", "Munroe C", "Khan AI", "Chowdhury F", "Schildhauer S", "Desilets N", "Seidman JC", "Ryan ET", "Bhuiyan MTR", "Qadri F", "Aiemjoy K", "Morrison DE", "Charles RC"]
+  citation-title: "Antibody Kinetics Following Confirmed Shigella Infection: A Longitudinal Study in Dhaka, Bangladesh"
+  container-title: medRxiv
+  journal-title: '*medRxiv*'
+  citation-title-parts: [{"text": "Antibody Kinetics Following Confirmed ", "italic": false}, {"text": "Shigella", "italic": true}, {"text": " Infection: A Longitudinal Study in Dhaka, Bangladesh", "italic": false}]
 - author:
   - family: Lai
     given: Kristina W.
@@ -137,18 +231,23 @@
     given: Kristen
   - family: Morrison
     given: Douglas Ezra
+  container-title: International Journal of Epidemiology
   doi: 10.1101/2025.06.04.25328941
   id: Lai_2025
-  issued: "2025-06"
-  publisher: openRxiv
+  note: In press; DOI links to preprint
+  status: in press
   title: Serocalculator, an r package for estimating seroincidence from
     cross-sectional serological data
   type: article-journal
   url: "http://dx.doi.org/10.1101/2025.06.04.25328941"
-  date: "2025-06"
+  journal-title: '*International Journal of Epidemiology* (in press)'
   path: https://doi.org/10.1101/2025.06.04.25328941
   highlight: 0
-  categories: [preprint]
+  categories: [in-press]
+  pmid: "40502584"
+  citation-authors: ["Lai KW", "Orwa C", "Seidman JC", "Garrett DO", "Saha SK", "Tamrakar D", "Qamar FN", "Charles RC", "Andrews JR", "Teunis P", "Aiemjoy K", "Morrison DE"]
+  citation-title: "Serocalculator, an R Package for Estimating Seroincidence from Cross-Sectional Serological Data"
+  citation-title-parts: [{"text": "Serocalculator, an R Package for Estimating Seroincidence from Cross-Sectional Serological Data", "italic": false}]
 - author:
   - family: Aiemjoy
     given: Kristen
@@ -203,6 +302,11 @@
   path: https://doi.org/10.64898/2026.08.03.26359544
   highlight: 0
   categories: [preprint]
+  citation-authors: ["Aiemjoy K", "Seidman JC", "Arzika AM", "Maliki R", "Abdou A", "Morrison DE", "Lai KW", "Garrett DO", "Munroe C", "Gonzalez A", "Sukri L", "Lebas E", "Cook C", "Arnold BF", "Lietman TM", "Neuzil KM", "Andrews JR", "Keenan JD", "Charles RC"]
+  citation-title: "Effect of Five Years of Biannual Azithromycin Mass Drug Administration on Enteric Fever Seroincidence in Niger: A Randomized Control Trial"
+  container-title: medRxiv
+  journal-title: '*medRxiv*'
+  citation-title-parts: [{"text": "Effect of Five Years of Biannual Azithromycin Mass Drug Administration on Enteric Fever Seroincidence in Niger: A Randomized Control Trial", "italic": false}]
 - author:
   - family: Shrestha
     given: Aastha
@@ -228,19 +332,23 @@
     given: Kristen
   - family: Tamrakar
     given: Dipesh
+  container-title: BMC Infectious Diseases
   doi: 10.64898/2026.07.14.26357903
   id: Shrestha_2026
-  issued: "2026-07"
-  publisher: openRxiv
+  note: In press; DOI links to preprint
+  status: in press
   title: "Rising dengue burden in high-altitude central nepal: Evidence
     from a population-based longitudinal serosurvey, 2019-2023"
   title-short: Rising dengue burden in high-altitude central nepal
   type: article-journal
   url: "http://dx.doi.org/10.64898/2026.07.14.26357903"
-  date: "2026-07"
+  journal-title: '*BMC Infectious Diseases* (in press)'
   path: https://doi.org/10.64898/2026.07.14.26357903
   highlight: 0
-  categories: [preprint]
+  categories: [in-press]
+  citation-authors: ["Shrestha A", "Thapa M", "Shrestha S", "Tamrakar S", "Ranjitkar U", "Katuwal N", "Shahi SB", "Naga SR", "Andrews JR", "Shrestha R", "Aiemjoy K", "Tamrakar D"]
+  citation-title: "Rising Dengue Burden in High-Altitude Central Nepal: Evidence from a Population-Based Longitudinal Serosurvey, 2019-2023"
+  citation-title-parts: [{"text": "Rising Dengue Burden in High-Altitude Central Nepal: Evidence from a Population-Based Longitudinal Serosurvey, 2019-2023", "italic": false}]
 - author:
   - family: Zhang
     given: Meiwen
@@ -263,7 +371,7 @@
   - family: Maude
     given: Richard J
   - family: Day
-    given: Nicholas PJ
+    given: Nicholas P J
   - family: Peto
     given: Thomas J
   - family: Chantratita
@@ -274,21 +382,26 @@
     given: Yoel
   - family: Aiemjoy
     given: Kristen
-  doi: 10.64898/2026.02.01.26343908
+  container-title: PLOS Neglected Tropical Diseases
+  doi: 10.1371/journal.pntd.0014691
   id: Zhang_2026
-  issued: "2026-02"
-  publisher: openRxiv
+  issue: 9
+  issued: "2026-09"
+  page: e0014691
   title: "Estimating enteric fever seroincidence in rural western
-    cambodia: Findings from a population-based cross-sectional
+    Cambodia: Findings from a population-based cross-sectional
     serosurvey"
-  title-short: Estimating enteric fever seroincidence in rural western
-    cambodia
   type: article-journal
-  url: "http://dx.doi.org/10.64898/2026.02.01.26343908"
-  date: "2026-02"
-  path: https://doi.org/10.64898/2026.02.01.26343908
+  url: "https://doi.org/10.1371/journal.pntd.0014691"
+  volume: 20
+  journal-title: '*PLOS Neglected Tropical Diseases*'
+  date: "2026-09"
+  path: https://doi.org/10.1371/journal.pntd.0014691
   highlight: 0
-  categories: [preprint]
+  pmid: "42685141"
+  citation-authors: ["Zhang M", "Saiprom N", "Tripura R", "Dysoley L", "Chanpheakdey P", "Moul V", "Chandna A", "Batty EM", "Lee SJ", "Maude RJ", "Day NPJ", "Peto TJ", "Chantratita N", "Charles R", "Lubell Y", "Aiemjoy K"]
+  citation-title: "Estimating Enteric Fever Seroincidence in Rural Western Cambodia: Findings from a Population-Based Cross-Sectional Serosurvey"
+  citation-title-parts: [{"text": "Estimating Enteric Fever Seroincidence in Rural Western Cambodia: Findings from a Population-Based Cross-Sectional Serosurvey", "italic": false}]
 - author:
   - family: Saiprom
     given: Natnaree
@@ -332,6 +445,10 @@
   date: "2026-08"
   path: https://doi.org/10.1016/j.lanmic.2026.101450
   highlight: 0
+  pmid: "42607693"
+  citation-authors: ["Saiprom N", "Nimnuan-ngam S", "Phunpang R", "Schildhauer SH", "Morrison E", "Tandhavanant S", "Chandna A", "Sengyee S", "West TE", "Burtnick MN", "Brett PJ", "Chantratita N", "Aiemjoy K"]
+  citation-title: "Antibody Dynamics after Melioidosis Infection in Thailand: A Retrospective Cohort Study"
+  citation-title-parts: [{"text": "Antibody Dynamics after Melioidosis Infection in Thailand: A Retrospective Cohort Study", "italic": false}]
 - author:
   - family: Seidman
     given: Jessica C.
@@ -412,6 +529,10 @@
   date: "2026-08"
   path: https://doi.org/10.3201/eid3208.250753
   highlight: 0
+  pmid: "42521461"
+  citation-authors: ["Seidman JC", "Aiemjoy K", "Adnan M", "Dehraj IF", "Iqbal J", "Iqbal K", "Irfan S", "Islam N", "Kabir MS", "Katuwal N", "Maria N", "Memon MA", "Munira SJ", "Naga SR", "Pradhan S", "Sarkar A", "Shrestha R", "Shrestha S", "Al Sium SM", "Vaidya K", "Morrison DE", "Carter AS", "Saha S", "Tamrakar D", "Yousafzai MT", "Garrett DO", "Luby SP", "Qamar FN", "Saha S", "Andrews JR", "Charles RC"]
+  citation-title: "Use of Salmonella enterica Serovar Typhi Hemolysin E and Lipopolysaccharide IgA to Identify Enteric Fever Cases, South Asia"
+  citation-title-parts: [{"text": "Use of ", "italic": false}, {"text": "Salmonella enterica", "italic": true}, {"text": " Serovar Typhi Hemolysin E and Lipopolysaccharide IgA to Identify Enteric Fever Cases, South Asia", "italic": false}]
 - author:
   - family: Munira
     given: Sira Jam
@@ -461,6 +582,10 @@
   date: "2026-04"
   path: https://doi.org/10.1093/ofid/ofag197
   highlight: 0
+  pmid: "42078191"
+  citation-authors: ["Munira SJ", "Kanon N", "Islam N", "Kabir MS", "Sarkar A", "Polash SA", "Rahman H", "Carter AS", "Charles RC", "Andrews JR", "Luby SP", "Aiemjoy K", "Garrett DO", "Saha SK", "Seidman JC", "Saha S"]
+  citation-title: "Estimating Enteric Fever Seroincidence in Bangladesh using Rapid Serosurveys"
+  citation-title-parts: [{"text": "Estimating Enteric Fever Seroincidence in Bangladesh using Rapid Serosurveys", "italic": false}]
 - author:
   - family: Khan
     given: Aslam
@@ -510,6 +635,10 @@
   date: "2026-03"
   path: https://doi.org/10.3201/eid3203.250469
   highlight: 0
+  pmid: "41863782"
+  citation-authors: ["Khan A", "Kamenskaya P", "Rezende I", "Mutuku FM", "Ndenga B", "Jembe Z", "Maina P", "Chebii P", "Ronga C", "Okuta V", "Garrett DO", "Bisanzio D", "Aiemjoy K", "Andrews JR", "LaBeaud AD", "Charles R"]
+  citation-title: "Seroincidence Rate of Typhoidal Salmonella in Children, Kenya, 2017--2018"
+  citation-title-parts: [{"text": "Seroincidence Rate of Typhoidal ", "italic": false}, {"text": "Salmonella", "italic": true}, {"text": " in Children, Kenya, 2017--2018", "italic": false}]
 - author:
   - family: Tamrakar
     given: Dipesh
@@ -569,6 +698,10 @@
   date: "2026-01"
   path: https://doi.org/10.1371/journal.pntd.0013242
   highlight: 0
+  pmid: "41564028"
+  citation-authors: ["Tamrakar D", "Naga SR", "Jung E", "Shrestha B", "Bista Roka P", "Pokharel R", "Shahi SB", "Bajracharya AT", "Mahadup SK", "Katuwal N", "Doyle K", "Seidman JC", "Carter AS", "Luby SP", "Bogoch II", "Aiemjoy K", "Garrett DO", "Shrestha R", "Andrews JR"]
+  citation-title: "Impact of the COVID-19 Pandemic and Typhoid Conjugate Vaccine Introduction on Typhoid Fever in Nepal"
+  citation-title-parts: [{"text": "Impact of the COVID-19 Pandemic and Typhoid Conjugate Vaccine Introduction on Typhoid Fever in Nepal", "italic": false}]
 - author:
   - family: Teunis
     given: Peter F. M.
@@ -604,6 +737,10 @@
   date: "2026-03"
   path: https://doi.org/10.1016/j.epidem.2025.100874
   highlight: 0
+  pmid: "41406675"
+  citation-authors: ["Teunis PFM", "Seidman JC", "Tamrakar D", "Qamar FN", "Saha SK", "Garrett DO", "Andrews JR", "Charles RC", "Aiemjoy K"]
+  citation-title: "Seroresponse to Repeated Infections with Salmonella Enterica Typhi and Paratyphi A"
+  citation-title-parts: [{"text": "Seroresponse to Repeated Infections with Salmonella Enterica Typhi and Paratyphi A", "italic": false}]
 - author:
   - family: Kamau
     given: Everlyn
@@ -756,6 +893,10 @@
   date: "2025-07"
   path: https://doi.org/10.1038/s41467-025-60581-z
   highlight: 0
+  pmid: "40593530"
+  citation-authors: ["Kamau E", "Ante-Testard PA", "Gwyn S", "Blumberg S", "Abdalla Z", "Aiemjoy K", "Amza A", "Aragie S", "Arzika AM", "Awoussi MS", "Bailey RL", "Butcher R", "Callahan EK", "Chaima D", "Dawed AA", "Díaz MIS", "Domingo ABS", "Drakeley C", "Elshafie BE", "Emerson PM", "Fornace K", "Gass K", "Goodhew EB", "Hammou J", "Harding-Esch EM", "Hooper P", "Kadri B", "Kalua K", "Kanyi S", "Kasubi M", "Kello AB", "Ko R", "Lammie PJ", "Lescano AG", "Maliki R", "Masika MP", "Migchelsen SJ", "Nassirou B", "Nesemann JM", "Parameswaran N", "Pomat W", "Renneker KK", "Roberts C", "Rymil P", "Sata E", "Senyonjo L", "Seife F", "Sillah A", "Sokana O", "Srivathsan A", "Tadesse Z", "Taleo F", "Taylor EM", "Tekeraoi R", "Togbey K", "West SK", "Wickens K", "William T", "Wittberg DM", "Yeboah-Manu D", "Youbi M", "Zeru T", "Keenan JD", "Lietman TM", "Solomon AW", "Nash SD", "Martin DL", "Arnold BF"]
+  citation-title: "Characterizing Trachoma Elimination using Serology"
+  citation-title-parts: [{"text": "Characterizing Trachoma Elimination using Serology", "italic": false}]
 - author:
   - family: Abraham
     given: Dilip
@@ -805,6 +946,10 @@
   date: "2025-03"
   path: https://doi.org/10.1371/journal.pntd.0012373
   highlight: 0
+  pmid: "40029872"
+  citation-authors: ["Abraham D", "Kathiresan L", "Sasikumar M", "Aiemjoy K", "Charles RC", "Kumar D", "Srinivasan R", "Troman C", "Gray E", "Uzzell CB", "John J", "Veeraraghavan B", "Grassly NC", "Mohan VR"]
+  citation-title: "Wastewater Surveillance for Salmonella Typhi and Its Association with Seroincidence of Enteric Fever in Vellore, India"
+  citation-title-parts: [{"text": "Wastewater Surveillance for Salmonella Typhi and Its Association with Seroincidence of Enteric Fever in Vellore, India", "italic": false}]
 - author:
   - family: Katuwal
     given: Nishan
@@ -845,6 +990,10 @@
   date: "2024-08"
   path: https://doi.org/10.1371/journal.pntd.0012375
   highlight: 0
+  pmid: "39102451"
+  citation-authors: ["Katuwal N", "Thapa M", "Shrestha S", "Vaidya K", "Bogoch II", "Shrestha R", "Andrews JR", "Tamrakar D", "Aiemjoy K"]
+  citation-title: "Hepatitis E Virus in the Kathmandu Valley: Insights from a Representative Longitudinal Serosurvey"
+  citation-title-parts: [{"text": "Hepatitis E Virus in the Kathmandu Valley: Insights from a Representative Longitudinal Serosurvey", "italic": false}]
 - author:
   - family: Aiemjoy
     given: Kristen
@@ -893,6 +1042,10 @@
   date: "2024-08"
   path: https://doi.org/10.4269/ajtmh.23-0475
   highlight: 0
+  pmid: "38861980"
+  citation-authors: ["Aiemjoy K", "Katuwal N", "Vaidya K", "Shrestha S", "Thapa M", "Teunis P", "Bogoch II", "Trowbridge P", "Blacksell SD", "Paris DH", "Wangrangsimakul T", "Varghese GM", "Maude RJ", "Tamrakar D", "Andrews JR"]
+  citation-title: "Estimating the Seroincidence of Scrub Typhus using Antibody Dynamics after Infection"
+  citation-title-parts: [{"text": "Estimating the Seroincidence of Scrub Typhus using Antibody Dynamics after Infection", "italic": false}]
 - author:
   - family: Looareesuwan
     given: Panita
@@ -928,6 +1081,9 @@
   date: "2023-11"
   path: https://doi.org/10.1093/jtm/taad143
   highlight: 0
+  citation-authors: ["Looareesuwan P", "Aiemjoy K", "Charoensakulchai S", "Thaipadungpanit J", "Wongsantichon J", "Tanganuchitcharnchai A", "Rungrojn A", "Blacksell SD", "Matsee W"]
+  citation-title: "Diagnostic Challenges and Antibody Kinetics in a Paediatric Traveller with Scrub Typhus"
+  citation-title-parts: [{"text": "Diagnostic Challenges and Antibody Kinetics in a Paediatric Traveller with Scrub Typhus", "italic": false}]
 - author:
   - family: Teunis
     given: Peter F. M.
@@ -956,6 +1112,10 @@
   date: "2023-09"
   path: https://doi.org/10.1002/sim.9906
   highlight: 0
+  pmid: "37753713"
+  citation-authors: ["Teunis PFM", "Wang Y", "Aiemjoy K", "Kretzschmar M", "Aerts M"]
+  citation-title: "Estimating Seroconversion Rates Accounting for Repeated Infections by Approximate Bayesian Computation"
+  citation-title-parts: [{"text": "Estimating Seroconversion Rates Accounting for Repeated Infections by Approximate Bayesian Computation", "italic": false}]
 - author:
   - family: Aiemjoy
     given: Kristen
@@ -983,6 +1143,10 @@
   date: "2023-05"
   path: https://doi.org/10.1093/ofid/ofad021
   highlight: 0
+  pmid: "37274530"
+  citation-authors: ["Aiemjoy K", "Seidman JC", "Charles RC", "Andrews JR"]
+  citation-title: "Seroepidemiology for Enteric Fever: Emerging Approaches and Opportunities"
+  citation-title-parts: [{"text": "Seroepidemiology for Enteric Fever: Emerging Approaches and Opportunities", "italic": false}]
 - author:
   - family: Tedijanto
     given: Christine
@@ -1053,6 +1217,10 @@
   date: "2023-06"
   path: https://doi.org/10.1038/s41467-023-38940-5
   highlight: 0
+  pmid: "37277341"
+  citation-authors: ["Tedijanto C", "Solomon AW", "Martin DL", "Nash SD", "Keenan JD", "Lietman TM", "Lammie PJ", "Aiemjoy K", "Amza A", "Aragie S", "Arzika AM", "Callahan EK", "Carolan S", "Dawed AA", "Goodhew EB", "Gwyn S", "Hammou J", "Kadri B", "Kalua K", "Maliki R", "Nassirou B", "Seife F", "Tadesse Z", "West SK", "Wittberg DM", "Zeru Tadege T", "Arnold BF"]
+  citation-title: "Monitoring Transmission Intensity of Trachoma with Serology"
+  citation-title-parts: [{"text": "Monitoring Transmission Intensity of Trachoma with Serology", "italic": false}]
 - author:
   - family: Aiemjoy
     given: Kristen
@@ -1095,6 +1263,10 @@
   date: "2022-11"
   path: https://doi.org/10.3201/eid2811.220239
   highlight: 0
+  pmid: "36286224"
+  citation-authors: ["Aiemjoy K", "Rumunu J", "Hassen JJ", "Wiens KE", "Garrett D", "Kamenskaya P", "Harris JB", "Azman AS", "Teunis P", "Seidman JC", "Wamala JF", "Andrews JR", "Charles RC"]
+  citation-title: "Seroincidence of Enteric Fever, Juba, South Sudan"
+  citation-title-parts: [{"text": "Seroincidence of Enteric Fever, Juba, South Sudan", "italic": false}]
 - author:
   - family: Garrett
     given: Denise O
@@ -1204,6 +1376,10 @@
   date: "2022-07"
   path: https://doi.org/10.1016/s2214-109x(22)00119-x
   highlight: 0
+  pmid: "35714648"
+  citation-authors: ["Garrett DO", "Longley AT", "Aiemjoy K", "Yousafzai MT", "Hemlock C", "Yu AT", "Vaidya K", "Tamrakar D", "Saha S", "Bogoch II", "Date K", "Saha S", "Islam MS", "Sayeed KMI", "Bern C", "Shakoor S", "Dehraj IF", "Mehmood J", "Sajib MSI", "Islam M", "Thobani RS", "Hotwani A", "Rahman N", "Irfan S", "Naga SR", "Memon AM", "Pradhan S", "Iqbal K", "Shrestha R", "Rahman H", "Hasan MM", "Qazi SH", "Kazi AM", "Saddal NS", "Jamal R", "Hunzai MJ", "Hossain T", "Marks F", "Carter AS", "Seidman JC", "Qamar FN", "Saha SK", "Andrews JR", "Luby SP"]
+  citation-title: "Incidence of Typhoid and Paratyphoid Fever in Bangladesh, Nepal, and Pakistan: Results of the Surveillance for Enteric Fever in Asia Project"
+  citation-title-parts: [{"text": "Incidence of Typhoid and Paratyphoid Fever in Bangladesh, Nepal, and Pakistan: Results of the Surveillance for Enteric Fever in Asia Project", "italic": false}]
 - author:
   - family: Aiemjoy
     given: Kristen
@@ -1318,6 +1494,10 @@
   date: "2022-08"
   path: https://doi.org/10.1016/s2666-5247(22)00114-8
   highlight: 0
+  pmid: "35750069"
+  citation-authors: ["Aiemjoy K", "Seidman JC", "Saha S", "Munira SJ", "Islam Sajib MS", "Sium SMA", "Sarkar A", "Alam N", "Zahan FN", "Kabir MS", "Tamrakar D", "Vaidya K", "Shrestha R", "Shakya J", "Katuwal N", "Shrestha S", "Yousafzai MT", "Iqbal J", "Dehraj IF", "Ladak Y", "Maria N", "Adnan M", "Pervaiz S", "Carter AS", "Longley AT", "Fraser C", "Ryan ET", "Nodoushani A", "Fasano A", "Leonard MM", "Kenyon V", "Bogoch II", "Jeon HJ", "Haselbeck A", "Park SE", "Zellweger RM", "Marks F", "Owusu-Dabo E", "Adu-Sarkodie Y", "Owusu M", "Teunis P", "Luby SP", "Garrett DO", "Qamar FN", "Saha SK", "Charles RC", "Andrews JR"]
+  citation-title: "Estimating Typhoid Incidence from Community-Based Serosurveys: A Multicohort Study"
+  citation-title-parts: [{"text": "Estimating Typhoid Incidence from Community-Based Serosurveys: A Multicohort Study", "italic": false}]
 - author:
   - family: Morrison
     given: Doug
@@ -1343,6 +1523,10 @@
   date: "2021-05"
   path: https://doi.org/10.1111/biom.13472
   highlight: 0
+  pmid: "33866544"
+  citation-authors: ["Morrison D", "Laeyendecker O", "Brookmeyer R"]
+  citation-title: "Regression with Interval‐censored Covariates: Application to Cross‐sectional Incidence Estimation"
+  citation-title-parts: [{"text": "Regression with Interval‐censored Covariates: Application to Cross‐sectional Incidence Estimation", "italic": false}]
 - author:
   - family: Aiemjoy
     given: Kristen
@@ -1383,6 +1567,10 @@
   date: "2020-09"
   path: https://doi.org/10.1371/journal.pntd.0008647
   highlight: 0
+  pmid: "32877398"
+  citation-authors: ["Aiemjoy K", "Aragie S", "Wittberg DM", "Tadesse Z", "Callahan EK", "Gwyn S", "Martin D", "Keenan JD", "Arnold BF"]
+  citation-title: "Seroprevalence of Antibodies Against Chlamydia Trachomatis and Enteropathogens and Distance to the Nearest Water Source among Young Children in the Amhara Region of Ethiopia"
+  citation-title-parts: [{"text": "Seroprevalence of Antibodies Against Chlamydia Trachomatis and Enteropathogens and Distance to the Nearest Water Source among Young Children in the Amhara Region of Ethiopia", "italic": false}]
 - author:
   - family: Morrison
     given: Doug
@@ -1407,6 +1595,10 @@
   date: "2019-05"
   path: https://doi.org/10.1002/sim.8196
   highlight: 0
+  pmid: "31115081"
+  citation-authors: ["Morrison D", "Laeyendecker O", "Brookmeyer R"]
+  citation-title: "Cross‐sectional HIV Incidence Estimation in an Evolving Epidemic"
+  citation-title-parts: [{"text": "Cross‐sectional HIV Incidence Estimation in an Evolving Epidemic", "italic": false}]
 - author:
   - family: Morrison
     given: Doug
@@ -1432,3 +1624,7 @@
   date: "2018-07"
   path: https://doi.org/10.1515/scid-2017-0003
   highlight: 0
+  pmid: "30701015"
+  citation-authors: ["Morrison D", "Laeyendecker O", "Konikoff J", "Brookmeyer R"]
+  citation-title: "Cross-Sectional HIV Incidence Estimation with Missing Biomarkers"
+  citation-title-parts: [{"text": "Cross-Sectional HIV Incidence Estimation with Missing Biomarkers", "italic": false}]

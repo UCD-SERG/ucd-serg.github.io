@@ -1,10 +1,11 @@
 ---
 title: "Kristen Aiemjoy, PhD, MSc"
 lastname: "Aiemjoy"
-image: kaiemjoy-office.jpg
+image: kristen-aiemjoy-2026.jpg
 image-alt: "Portrait photo of Kristen Aiemjoy"
+image-position: "50% 25%"
 resources:
-  - Aiemjoy_cv_25.pdf
+  - aiemjoy_cv.pdf
 about:
   template: solana
   links:
@@ -14,14 +15,17 @@ about:
     - icon: globe
       text: Faculty Profile
       href: https://health.ucdavis.edu/phs/team/43064/kristen-aiemjoy---infectious-diseases---epidemiology/
-    - icon: file-text
-      text: CV
-      href: people/kaiemjoy/Aiemjoy_cv_25.pdf
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0003-1886-2699
 subtitle: "Assistant Professor of Epidemiology"
-institution: "UC Davis"
+institution: "UC Davis · Mahidol University"
 ---
 
+[Download CV (PDF)](aiemjoy_cv.pdf){.about-link download=""}
+
 Kristen Aiemjoy is an Assistant Professor of Epidemiology in the Department of Public Health Sciences at the UC Davis School of Medicine. 
+She is also an Adjunct Assistant Professor in the Faculty of Tropical Medicine at Mahidol University and is affiliated with the Mahidol Oxford Tropical Medicine Research Unit (MORU).
 She and Dr. Morrison jointly lead the UC Davis Seroepidemiology Research Group (UCD-SeRG). 
 Dr. Aiemjoy's research focuses on developing seroepidemiologic methods to characterize infection burden for 
 enteric fever (*Salmonella* Typhi and Paratyphi), 

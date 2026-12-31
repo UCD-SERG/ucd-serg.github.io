@@ -14,3 +14,6 @@ ucd.serg.github.io*.tgz
 
 # Quarto installer
 *.deb
+
+# Local archive of original media; publish only website-sized images.
+/.original-media/
