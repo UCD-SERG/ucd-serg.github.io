@@ -1,5 +1,13 @@
 [
   {
+    "listing": "/index.html",
+    "items": []
+  },
+  {
+    "listing": "/software.html",
+    "items": []
+  },
+  {
     "listing": "/team.html",
     "items": [
       "/people/skang/bio-skang.html",
@@ -12,14 +20,6 @@
       "/people/ekamau/bio-ekamau.html",
       "/people/ksjlee/bio-ksjlee.html"
     ]
-  },
-  {
-    "listing": "/software.html",
-    "items": []
-  },
-  {
-    "listing": "/index.html",
-    "items": []
   },
   {
     "listing": "/publications.html",
