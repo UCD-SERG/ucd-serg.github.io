@@ -123,7 +123,7 @@ mark_in_press <- function(entry, journal) {
   # These dates and the publisher describe the preprint, not the accepted paper.
   entry <- gsub(
     paste0(
-      ",\\s*(year|month|publisher)\\s*=\\s*",
+      ",\\s*(year|month|date|publisher)\\s*=\\s*",
       "(\\{[^{}]*\\}|\"[^\"]*\"|[^,}]+)"
     ),
     "", entry, ignore.case = TRUE, perl = TRUE

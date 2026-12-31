@@ -18,7 +18,7 @@ in_press_index <- match(tolower(doi_ids), tolower(in_press$DOI))
 categories[!is.na(in_press_index)] <- "in-press"
 
 bibtex_entries <-
-  cr_cn(dois, format = "bibtex") |>
+  cr_cn(doi_ids, format = "bibtex") |>
   unlist() |>
   stringr::str_trim(side = "left") |>
   normalize_bibtex_months()

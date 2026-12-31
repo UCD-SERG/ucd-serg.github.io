@@ -27,7 +27,8 @@ listing <- yaml::read_yaml(listing_file)[[1]]
 stopifnot(
   as.character(listing$pmid) == "12345",
   listing[["citation-title"]] == "A Study",
-  identical(listing[["citation-authors"]], "Example AMB")
+  identical(unlist(listing[["citation-authors"]], use.names = FALSE),
+            "Example AMB")
 )
 
 # A supplied identifier must not override one already present in BibTeX.

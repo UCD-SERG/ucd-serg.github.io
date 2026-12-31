@@ -7,7 +7,7 @@ source(source_file)
 preprint <- paste0(
   "@article{Shrestha_2026, title={Dengue seroincidence}, ",
   "author={Shrestha, Aastha}, DOI={10.64898/2026.07.14.26357903}, ",
-  "publisher={openRxiv}, year={2026}, month=jul}"
+  "publisher={openRxiv}, year={2026}, month=jul, date={2026-07-14}}"
 )
 accepted <- mark_in_press(preprint, "BMC Infectious Diseases")
 
@@ -30,7 +30,7 @@ for (journal_value in c("{medRxiv}", '"medRxiv"', "medRxiv")) {
 # on the preprint's date or by the preprint server.
 stopifnot(
   grepl("10.64898/2026.07.14.26357903", accepted, fixed = TRUE),
-  !grepl("year=|month=|publisher=", accepted),
+  !grepl("year=|month=|date=|publisher=", accepted),
   grepl("journal={BMC Infectious Diseases}", accepted, fixed = TRUE),
   grepl("pubstate={inpress}", accepted, fixed = TRUE)
 )
